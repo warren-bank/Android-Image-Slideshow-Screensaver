@@ -20,6 +20,10 @@ public class SettingsHelper {
     return get_integer(R.string.pref_imageduration_key, R.string.pref_imageduration_default);
   }
 
+  public int getWakeUpAfterDuration() {
+    return get_integer(R.string.pref_wakeupafterduration_key, R.string.pref_wakeupafterduration_default);
+  }
+
   public boolean useMediaStore() {
     return get_boolean(R.string.pref_usemediastore_key, R.string.pref_usemediastore_default);
   }

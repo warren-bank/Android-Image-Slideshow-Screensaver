@@ -8,14 +8,13 @@ import androidx.annotation.RequiresApi;
 import androidx.fragment.app.Fragment;
 
 import android.content.pm.ActivityInfo;
-import android.service.dreams.DreamService;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.WindowManager;
 
 /** Displays a {@link HorizontalGalleryFragment}. */
 @RequiresApi(17)
-public class MainDaydream extends DreamService implements SensorOrientationChangeNotifier.Listener {
+public class MainDaydream extends TimedDreamService implements SensorOrientationChangeNotifier.Listener {
   private Fragment fragment;
 
   @Override

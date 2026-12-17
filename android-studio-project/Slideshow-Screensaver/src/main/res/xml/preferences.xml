@@ -11,6 +11,13 @@
       android:defaultValue="@string/pref_imageduration_default"
       android:dialogTitle="@string/pref_imageduration_dlg" />
 
+    <EditTextPreference
+      android:key="@string/pref_wakeupafterduration_key"
+      android:title="@string/pref_wakeupafterduration_title"
+      android:inputType="number"
+      android:defaultValue="@string/pref_wakeupafterduration_default"
+      android:dialogTitle="@string/pref_wakeupafterduration_dlg" />
+
     <CheckBoxPreference
       android:key="@string/pref_usemediastore_key"
       android:title="@string/pref_usemediastore_title"

@@ -11,9 +11,14 @@
   <string name="pref_settings_title">Slideshow Settings</string>
 
   <string translatable="false" name="pref_imageduration_key">pref_imageduration</string>
-  <string name="pref_imageduration_title">Time Duration (ms).</string>
-  <string name="pref_imageduration_dlg">Enter time duration (ms) to display images:</string>
+  <string name="pref_imageduration_title">Image duration.</string>
+  <string name="pref_imageduration_dlg">Time duration (in milliseconds) to display each image:</string>
   <string translatable="false" name="pref_imageduration_default">2500</string>
+
+  <string translatable="false" name="pref_wakeupafterduration_key">pref_wakeupafterduration</string>
+  <string name="pref_wakeupafterduration_title">Wake up after duration.</string>
+  <string name="pref_wakeupafterduration_dlg">Maximum time duration (in minutes) to display slideshow:</string>
+  <string translatable="false" name="pref_wakeupafterduration_default">0</string>
 
   <string translatable="false" name="pref_usemediastore_key">pref_usemediastore</string>
   <string name="pref_usemediastore_title">Use MediaStore provider.</string>
