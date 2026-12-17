@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">SlidePrikaži Screensaver</string>
-  <string name="image_content_description">Foto</string>
-  <string name="pref_value_enabled">Omogućeni</string>
-  <string name="pref_value_disabled">Onemogućen</string>
-  <string name="pref_settings_title">Postavke slideshow-a</string>
-  <string name="pref_imageduration_title">Trajanje Vremena (ms).</string>
-  <string name="pref_imageduration_dlg">Unesite trajanje vremena (ms) za prikaz slika:</string>
-  <string name="pref_usemediastore_title">Koristi MediaStore dobavljač.</string>
-  <string name="pref_usemediastore_dlg">Pokaži slike iz Android indeks pripojenih memorijenih uređaja:</string>
+  <string name="app_name">Slideshow čuvar zaslona</string>
+  <string name="image_content_description">Fotografija</string>
+  <string name="pref_value_enabled">Omogućeno</string>
+  <string name="pref_value_disabled">Onesposobljen</string>
+  <string name="pref_settings_title">Postavke slajd-showa</string>
+  <string name="pref_imageduration_title">Trajanje slike.</string>
+  <string name="pref_imageduration_dlg">Trajanje (u milisekundama) prikazati svaku sliku:</string>
+  <string name="pref_wakeupafterduration_title">Probuditi se nakon trajanja.</string>
+  <string name="pref_wakeupafterduration_dlg">Najveći vremenski trajanje (za nekoliko minuta) prikaži slajdshow:</string>
+  <string name="pref_usemediastore_title">Upotrebljavati MediaStore pružatelj.</string>
+  <string name="pref_usemediastore_dlg">Prikaži slike iz Android indeks priključenih uređaja za pohranu:</string>
   <string name="pref_directoryselector_title">Staza direktorija.</string>
-  <string name="pref_directoryselector_dlg">Direktorij:</string>
-  <string name="pref_recursedirectory_title">Rekurse u poddirektorije.</string>
+  <string name="pref_directoryselector_dlg">Imenik:</string>
+  <string name="pref_recursedirectory_title">Ponovno ulazak u poddirektorije.</string>
   <string name="pref_recursedirectory_dlg">Uključi slike iz svih poddirektorija:</string>
-  <string name="pref_shuffle_title">Slučajna naredba.</string>
-  <string name="pref_shuffle_dlg">Nasumično promiješaj redoslijed slika:</string>
-  <string name="toast_storage_permission_denied">Dozvola za pohranu je obaveza</string>
+  <string name="pref_shuffle_title">Nasumičan redoslijed.</string>
+  <string name="pref_shuffle_dlg">Nasumično promiješajte redoslijed slika:</string>
+  <string name="toast_storage_permission_denied">Potreban je dopust za pohranu</string>
 </resources>

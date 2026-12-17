@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Uñacht\'äwi Pantalla Jark\'aqiri</string>
+  <string name="image_content_description">Uñacht\'äwi</string>
+  <string name="pref_value_enabled">Ch\'amanchata</string>
+  <string name="pref_value_disabled">Usuchjata</string>
+  <string name="pref_settings_title">Uñacht\'äwi Wakichäwinaka</string>
+  <string name="pref_imageduration_title">Uñacht\'äwi pacha.</string>
+  <string name="pref_imageduration_dlg">Pacha tupu (milisegundonakana) Sapa jamuqa uñacht\'ayañataki:</string>
+  <string name="pref_wakeupafterduration_title">Pacha tukuyatat sartaña.</string>
+  <string name="pref_wakeupafterduration_dlg">Jilïr pacha tupu (Juk\'a pachanakata) Uñacht\'äwi uñacht\'ayaña:</string>
+  <string name="pref_usemediastore_title">Apnaqaña MediaStore Churiri.</string>
+  <string name="pref_usemediastore_dlg">Uñacht\'ayäwinaka uka Android Ch\'ikt\'at imañ yänakan uñacht\'äwipa:</string>
+  <string name="pref_directoryselector_title">Thakhi.</string>
+  <string name="pref_directoryselector_dlg">Thakhinaka:</string>
+  <string name="pref_recursedirectory_title">Manqha directorionakaru mantaña.</string>
+  <string name="pref_recursedirectory_dlg">Taqi manqha imañawinakata jamuqanaka apthapiña:</string>
+  <string name="pref_shuffle_title">Jan amtat arunaka.</string>
+  <string name="pref_shuffle_dlg">Saminakan qhipapax maynit maynikam ch\'axwayam.:</string>
+  <string name="toast_storage_permission_denied">Imañatakix iyaw sañaw wakisi.</string>
+</resources>

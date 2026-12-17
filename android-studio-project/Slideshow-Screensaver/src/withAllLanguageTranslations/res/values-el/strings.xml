@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Slideshow Screensaver</string>
-  <string name="image_content_description">Φωτογραφία:</string>
-  <string name="pref_value_enabled">\' Ενεργή</string>
-  <string name="pref_value_disabled">\' Ατομα</string>
-  <string name="pref_settings_title">Ρυθμίσεις παρουσίασης διαφανών</string>
-  <string name="pref_imageduration_title">Χρόνος λήξης: (ms).</string>
-  <string name="pref_imageduration_dlg">Καταχώρηση χρονικής διάρκειας (ms) για προβολή εικόνων.:</string>
-  <string name="pref_usemediastore_title">Χρήση: MediaStore -παρόχου.</string>
-  <string name="pref_usemediastore_dlg">Εμφάνιση εικόνων από το Android δείκτης των συνδεδεμένων συσκευών αποθήκευσης,:</string>
+  <string name="app_name">Προβολή διαφανειών ως προφύλαξη οθόνης</string>
+  <string name="image_content_description">Φωτογραφία</string>
+  <string name="pref_value_enabled">Ενεργοποιημένο</string>
+  <string name="pref_value_disabled">Άτομα με αναπηρία</string>
+  <string name="pref_settings_title">Ρυθμίσεις παρουσίασης</string>
+  <string name="pref_imageduration_title">Διάρκεια εικόνας.</string>
+  <string name="pref_imageduration_dlg">Διάρκεια (σε χιλιοστά του δευτερολέπτου) για να εμφανιστεί κάθε εικόνα:</string>
+  <string name="pref_wakeupafterduration_title">Ξύπνημα μετά από ένα χρονικό διάστημα.</string>
+  <string name="pref_wakeupafterduration_dlg">Μέγιστη διάρκεια (σε λεπτά) για να εμφανιστεί η παρουσίαση:</string>
+  <string name="pref_usemediastore_title">Χρήση MediaStore πάροχος.</string>
+  <string name="pref_usemediastore_dlg">Εμφάνιση εικόνων από το Android κατάλογος των συνδεδεμένων συσκευών αποθήκευσης:</string>
   <string name="pref_directoryselector_title">Διαδρομή καταλόγου.</string>
-  <string name="pref_directoryselector_dlg">\' Κατάλογος:</string>
-  <string name="pref_recursedirectory_title">Επανάληψη σε subdirectories.</string>
-  <string name="pref_recursedirectory_dlg">Συμπερίληψη εικόνων από όλους τους υποκαταλόγους:</string>
-  <string name="pref_shuffle_title">Τυχαία σειρά..</string>
-  <string name="pref_shuffle_dlg">Τυχαία shuffle τη σειρά των εικόνων:</string>
-  <string name="toast_storage_permission_denied">Απαιτείται άδεια αποθήκευσης.</string>
+  <string name="pref_directoryselector_dlg">Κατάλογος:</string>
+  <string name="pref_recursedirectory_title">Αναδρομή στους υποκαταλόγους.</string>
+  <string name="pref_recursedirectory_dlg">Να συμπεριληφθούν εικόνες από όλους τους υποκαταλόγους:</string>
+  <string name="pref_shuffle_title">Τυχαία σειρά.</string>
+  <string name="pref_shuffle_dlg">Ανακάτεψε τυχαία τη σειρά των εικόνων:</string>
+  <string name="toast_storage_permission_denied">Απαιτείται άδεια αποθήκευσης</string>
 </resources>

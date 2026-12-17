@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">სლაიდშოუ ეკრანის დამცავი</string>
+  <string name="image_content_description">ფოტო</string>
+  <string name="pref_value_enabled">ჩართულია</string>
+  <string name="pref_value_disabled">შეზღუდული შესაძლებლობის მქონე</string>
+  <string name="pref_settings_title">სლაიდშოუს პარამეტრები</string>
+  <string name="pref_imageduration_title">სურათის ხანგრძლივობა.</string>
+  <string name="pref_imageduration_dlg">ხანგრძლივობა (მილისეკუნდებში) თითოეული სურათის გამოსათვლელად:</string>
+  <string name="pref_wakeupafterduration_title">გამოღვიძება დროის გასვლის შემდეგ.</string>
+  <string name="pref_wakeupafterduration_dlg">მაქსიმალური ხანგრძლივობა (წუთებში) სლაიდშოუს ჩვენება:</string>
+  <string name="pref_usemediastore_title">გამოყენება MediaStore მომწოდებელი.</string>
+  <string name="pref_usemediastore_dlg">აჩვენეთ სურათები Android მიმაგრებული საცავი მოწყობილობების ინდექსი:</string>
+  <string name="pref_directoryselector_title">დირექტორიის ბილიკი.</string>
+  <string name="pref_directoryselector_dlg">საინფორმაციო ბარათი:</string>
+  <string name="pref_recursedirectory_title">გადაინაცვლეთ ქვესარჩევებში.</string>
+  <string name="pref_recursedirectory_dlg">ჩართეთ სურათები ყველა ქვესარჩევიდან:</string>
+  <string name="pref_shuffle_title">შემთხვევითი წესრიგი.</string>
+  <string name="pref_shuffle_dlg">შეარყიეთ სურათების თანმიმდევრობა შემთხვევით:</string>
+  <string name="toast_storage_permission_denied">საჭიროა შენახვის ნებართვა</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Shfaqje slajdesh Ruajtësi i ekranit</string>
+  <string name="image_content_description">Foto</string>
+  <string name="pref_value_enabled">Aktivuar</string>
+  <string name="pref_value_disabled">I paaftë</string>
+  <string name="pref_settings_title">Caktimet e prezantimit</string>
+  <string name="pref_imageduration_title">Durimi i imazhit.</string>
+  <string name="pref_imageduration_dlg">Koha e zgjatjes (në milisekonda) për të shfaqur secilën imazh:</string>
+  <string name="pref_wakeupafterduration_title">Zgjohu pas kohëzgjatjes.</string>
+  <string name="pref_wakeupafterduration_dlg">Koha maksimale (në minuta) të shfaqësh slideshow-in:</string>
+  <string name="pref_usemediastore_title">Përdor MediaStore ofrues.</string>
+  <string name="pref_usemediastore_dlg">Shfaq imazhet nga Android indeksi i pajisjeve të bashkangjitura të magazinimit:</string>
+  <string name="pref_directoryselector_title">Shtegu i dosjes.</string>
+  <string name="pref_directoryselector_dlg">Direktori:</string>
+  <string name="pref_recursedirectory_title">Recurse në nëndirectori.</string>
+  <string name="pref_recursedirectory_dlg">Përfshini imazhet nga të gjitha nëndirectoritë:</string>
+  <string name="pref_shuffle_title">Rend i rastësishëm.</string>
+  <string name="pref_shuffle_dlg">Përziej rastësisht rendin e imazheve:</string>
+  <string name="toast_storage_permission_denied">Kërkohet leje për ruajtje</string>
+</resources>

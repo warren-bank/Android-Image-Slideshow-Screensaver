@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Zaslonski prikaz diaprojekta2</string>
+  <string name="app_name">Ohranjevalnik zaslona v obliki predstavitve</string>
   <string name="image_content_description">Fotografija</string>
   <string name="pref_value_enabled">Omogočeno</string>
-  <string name="pref_value_disabled">Onemogoče</string>
-  <string name="pref_settings_title">Nastavitve diaprojekcijske nastavitve</string>
-  <string name="pref_imageduration_title">Trajanje Časa (ms).</string>
-  <string name="pref_imageduration_dlg">Vnesite časovno trajanje (ms) za prikaz slik:</string>
-  <string name="pref_usemediastore_title">Uporabi MediaStore ponudnik.</string>
-  <string name="pref_usemediastore_dlg">Prikaži slike iz Android indeks priključne pomnilniške naprave:</string>
-  <string name="pref_directoryselector_title">Pot imenika.</string>
+  <string name="pref_value_disabled">Invalidi</string>
+  <string name="pref_settings_title">Nastavitve predstavitve</string>
+  <string name="pref_imageduration_title">Trajanje slike.</string>
+  <string name="pref_imageduration_dlg">Trajanje (v milisekundah) za prikaz vsake slike:</string>
+  <string name="pref_wakeupafterduration_title">Zbudi se po preteku časa.</string>
+  <string name="pref_wakeupafterduration_dlg">Najdaljši čas trajanja (v minutah) za prikaz diaprojekcije:</string>
+  <string name="pref_usemediastore_title">Uporaba MediaStore ponudnik.</string>
+  <string name="pref_usemediastore_dlg">Prikaži slike iz Android seznam priključenih pomnilniških naprav:</string>
+  <string name="pref_directoryselector_title">Pot do imenika.</string>
   <string name="pref_directoryselector_dlg">Imenik:</string>
-  <string name="pref_recursedirectory_title">Ponovno prekletstvo v podimenike.</string>
-  <string name="pref_recursedirectory_dlg">Vključi slike iz vseh podimenikov:</string>
-  <string name="pref_shuffle_title">Naključno zaporedje.</string>
-  <string name="pref_shuffle_dlg">Naključno premešanje vrstnega reda slik:</string>
-  <string name="toast_storage_permission_denied">Zahtevano je dovoljenje za shranjevanje</string>
+  <string name="pref_recursedirectory_title">Preiskaj podmapke.</string>
+  <string name="pref_recursedirectory_dlg">Vključi slike iz vseh podmap:</string>
+  <string name="pref_shuffle_title">Naključni vrstni red.</string>
+  <string name="pref_shuffle_dlg">Naključno premešaj vrstni red slik:</string>
+  <string name="toast_storage_permission_denied">Potrebno je dovoljenje za shranjevanje</string>
 </resources>

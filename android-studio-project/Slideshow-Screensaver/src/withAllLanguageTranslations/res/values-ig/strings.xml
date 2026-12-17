@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Ngwa nchekwa ihuenyo ngosipụta ihe onyonyo</string>
+  <string name="image_content_description">Foto</string>
+  <string name="pref_value_enabled">Ekwadoro</string>
+  <string name="pref_value_disabled">Nke mebiri</string>
+  <string name="pref_settings_title">Ntọala ngosi ihe onyonyo</string>
+  <string name="pref_imageduration_title">Oge onyonyo.</string>
+  <string name="pref_imageduration_dlg">Oge dị ogologo (n\'ime milisekọndu) igosi onyonyo ọ bụla:</string>
+  <string name="pref_wakeupafterduration_title">Tụọ ụra mgbe oge gasịrị.</string>
+  <string name="pref_wakeupafterduration_dlg">Oge kacha ogologo (n\'ime nkeji ole na ole) igosi ngosipụta ihe onyonyo:</string>
+  <string name="pref_usemediastore_title">Jiri MediaStore Onye na-enye.</string>
+  <string name="pref_usemediastore_dlg">Gosi onyonyo si na Android ndekọ ngwaọrụ nchekwa ejikọtara:</string>
+  <string name="pref_directoryselector_title">Ụzọ nchekwa faịlụ.</string>
+  <string name="pref_directoryselector_dlg">Ndepụta:</string>
+  <string name="pref_recursedirectory_title">Banye n\'ime ndekọ n\'okpuru.</string>
+  <string name="pref_recursedirectory_dlg">Gụnye onyonyo niile sitere na ndekọ n\'okpuru niile:</string>
+  <string name="pref_shuffle_title">Usoro n\'amaghị ama.</string>
+  <string name="pref_shuffle_dlg">Tụgharịa usoro onyonyo n\'ụzọ na-atụghị anya ya:</string>
+  <string name="toast_storage_permission_denied">A chọrọ ikike nchekwa</string>
+</resources>

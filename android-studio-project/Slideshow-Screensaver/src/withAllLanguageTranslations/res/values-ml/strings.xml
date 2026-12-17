@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Slideshow Screensaver</string>
+  <string name="app_name">സ്ലൈഡ്‌ഷോ സ്ക്രീൻസേവർ</string>
   <string name="image_content_description">ഫോട്ടോ</string>
-  <string name="pref_value_enabled">പ്രവര്ത്തനരഹിതം</string>
-  <string name="pref_value_disabled">പ്രവര്ത്തനരഹിതം</string>
-  <string name="pref_settings_title">Slideshow സജ്ജീകരണങ്ങള്</string>
-  <string name="pref_imageduration_title">സമയദിനം (ms).</string>
-  <string name="pref_imageduration_dlg">സമയദൈര്ഘ്യം നല്കുക (ms) ചിത്രങ്ങള് കാണിയ്ക്കാന്:</string>
-  <string name="pref_usemediastore_title">ഉപയോഗിക്കുക MediaStore പ്രദര്ശനം.</string>
-  <string name="pref_usemediastore_dlg">ചിത്രങ്ങള് കാണിക്കുക Android ബന്ധപ്പെടുത്തിയ സംഭരണ ഉപകരണങ്ങളുടെ സൂചകംName:</string>
+  <string name="pref_value_enabled">സജീവമാക്കിയിരിക്കുന്നു</string>
+  <string name="pref_value_disabled">വികലാംഗൻ</string>
+  <string name="pref_settings_title">സ്ലൈഡ്‌ഷോ ക്രമീകരണങ്ങൾ</string>
+  <string name="pref_imageduration_title">ചിത്രത്തിന്റെ ദൈർഘ്യം.</string>
+  <string name="pref_imageduration_dlg">സമയ ദൈർഘ്യം (മില്ലിസെക്കൻഡുകളിൽ) ഓരോ ചിത്രവും പ്രദർശിപ്പിക്കാൻ:</string>
+  <string name="pref_wakeupafterduration_title">നിശ്ചിത സമയത്തിന് ശേഷം ഉണരുക.</string>
+  <string name="pref_wakeupafterduration_dlg">പരമാവധി സമയ ദൈർഘ്യം (മിനിറ്റുകൾക്കുള്ളിൽ) സ്ലൈഡ്ഷോ പ്രദർശിപ്പിക്കുക:</string>
+  <string name="pref_usemediastore_title">ഉപയോഗിക്കുക MediaStore നൽകുന്നയാൾ.</string>
+  <string name="pref_usemediastore_dlg">ഇതിൽ നിന്നുള്ള ചിത്രങ്ങൾ കാണിക്കുക Android അറ്റാച്ച് ചെയ്ത സ്റ്റോറേജ് ഉപകരണങ്ങളുടെ സൂചിക:</string>
   <string name="pref_directoryselector_title">ഡയറക്ടറി പാത.</string>
   <string name="pref_directoryselector_dlg">ഡയറക്ടറി:</string>
-  <string name="pref_recursedirectory_title">ഉപഡയറക്ടറികളിലേയ്ക്കു് റിസര്സ് ചെയ്യുക.</string>
-  <string name="pref_recursedirectory_dlg">എല്ലാ ഉപഡയറക്ടറികളില് നിന്നും ചിത്രങ്ങള് ഉള്പ്പെടുത്തുക:</string>
+  <string name="pref_recursedirectory_title">ഉപഡയറക്ടറികളിലേക്ക് പ്രവേശിക്കുക.</string>
+  <string name="pref_recursedirectory_dlg">എല്ലാ സബ്ഡയറക്ടറികളിൽ നിന്നും ചിത്രങ്ങൾ ഉൾപ്പെടുത്തുക:</string>
   <string name="pref_shuffle_title">ക്രമരഹിതമായ ക്രമം.</string>
-  <string name="pref_shuffle_dlg">ചിത്രങ്ങളുടെ ക്രമം ക്രമരഹിതമായി ഷഫിൾ ചെയ്യുക:</string>
-  <string name="toast_storage_permission_denied">സ്റ്റോറേജ് അനുവാദം ആവശ്യമാണ്</string>
+  <string name="pref_shuffle_dlg">ചിത്രങ്ങളുടെ ക്രമം ക്രമരഹിതമായി ഇളക്കിമറിക്കുക:</string>
+  <string name="toast_storage_permission_denied">സംഭരണ അനുമതി ആവശ്യമാണ്</string>
 </resources>

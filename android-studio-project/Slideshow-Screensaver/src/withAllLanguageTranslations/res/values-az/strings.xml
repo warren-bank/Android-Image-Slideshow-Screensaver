@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Slayt şousu ekran qoruyucusu</string>
+  <string name="image_content_description">Foto</string>
+  <string name="pref_value_enabled">Aktivləşdirilib</string>
+  <string name="pref_value_disabled">Əlilliyi olan</string>
+  <string name="pref_settings_title">Slayt şousu parametrləri</string>
+  <string name="pref_imageduration_title">Şəklin müddəti.</string>
+  <string name="pref_imageduration_dlg">Vaxt müddəti (millisaniyələrlə) Hər bir şəkli göstərmək üçün:</string>
+  <string name="pref_wakeupafterduration_title">Müddət bitdikdən sonra oyan.</string>
+  <string name="pref_wakeupafterduration_dlg">Maksimum vaxt müddəti (dəqiqələr ərzində) Slayt şousunu göstər:</string>
+  <string name="pref_usemediastore_title">İstifadə et MediaStore Təchizatçı.</string>
+  <string name="pref_usemediastore_dlg">-dən şəkilləri göstər Android Qoşulmuş yaddaş qurğularının indeksi:</string>
+  <string name="pref_directoryselector_title">Qovluq yolu.</string>
+  <string name="pref_directoryselector_dlg">Kataloq:</string>
+  <string name="pref_recursedirectory_title">Alt qovluqlara daxil ol.</string>
+  <string name="pref_recursedirectory_dlg">Bütün alt qovluqlardan şəkilləri daxil edin:</string>
+  <string name="pref_shuffle_title">Təsadüfi sıra.</string>
+  <string name="pref_shuffle_dlg">Şəkillərin sırasını təsadüfi şəkildə qarışdırın:</string>
+  <string name="toast_storage_permission_denied">Yadda saxlama icazəsi tələb olunur</string>
+</resources>

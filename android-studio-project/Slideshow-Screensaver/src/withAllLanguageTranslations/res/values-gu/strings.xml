@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">સ્લાઈડ સ્ક્રીનસેવર</string>
+  <string name="app_name">સ્લાઇડશો સ્ક્રીનસેવર</string>
   <string name="image_content_description">ફોટો</string>
-  <string name="pref_value_enabled">સક્રિય થયેલ છે</string>
-  <string name="pref_value_disabled">નિષ્ક્રિય થયેલ</string>
-  <string name="pref_settings_title">Slideshow સુયોજનો</string>
-  <string name="pref_imageduration_title">સમય ગાળણ (ms).</string>
-  <string name="pref_imageduration_dlg">સમયગાળો દાખલ કરો (ms) ચિત્રો દર્શાવવા માટે:</string>
-  <string name="pref_usemediastore_title">વાપરો MediaStore પૂરો પાડનાર.</string>
-  <string name="pref_usemediastore_dlg">ચિત્રો બતાવો Android જોડાયેલ સંગ્રહ ઉપકરણોની અનુક્રમણિકા:</string>
-  <string name="pref_directoryselector_title">ડિરેક્ટરી પાથ.</string>
-  <string name="pref_directoryselector_dlg">ડિરેક્ટરી:</string>
-  <string name="pref_recursedirectory_title">ઉપડિરેક્ટરીઓમાં પાછા મેળવો.</string>
-  <string name="pref_recursedirectory_dlg">બધી ઉપડિરેક્ટરીઓમાંથી ચિત્રો સમાવો:</string>
-  <string name="pref_shuffle_title">રેન્ડમ ક્રમ.</string>
-  <string name="pref_shuffle_dlg">ચિત્રોની ક્રમમાં રેન્ડમ રીતે shuffle:</string>
-  <string name="toast_storage_permission_denied">સંગ્રહ પરવાનગી જરૂરી છે</string>
+  <string name="pref_value_enabled">સક્રિય</string>
+  <string name="pref_value_disabled">અપંગ</string>
+  <string name="pref_settings_title">સ્લાઇડશો સેટિંગ્સ</string>
+  <string name="pref_imageduration_title">છબીની અવધિ.</string>
+  <string name="pref_imageduration_dlg">સમયગાળો (મિલીસેકંડમાં) દરેક છબી દર્શાવવા માટે:</string>
+  <string name="pref_wakeupafterduration_title">નિર્ધારિત સમય બાદ જાગો.</string>
+  <string name="pref_wakeupafterduration_dlg">સર્વોચ્ચ સમયગાળો (મિનિટોમાં) સ્લાઇડશો બતાવો:</string>
+  <string name="pref_usemediastore_title">ઉપયોગ કરો MediaStore પ્રદાતા.</string>
+  <string name="pref_usemediastore_dlg">માંથી છબીઓ બતાવો Android જોડાયેલા સ્ટોરેજ ઉપકરણોની સૂચિ:</string>
+  <string name="pref_directoryselector_title">ડિરેક્ટરી માર્ગ.</string>
+  <string name="pref_directoryselector_dlg">સૂચિ:</string>
+  <string name="pref_recursedirectory_title">ઉપડિરેક્ટરીઓમાં પ્રવેશ કરો.</string>
+  <string name="pref_recursedirectory_dlg">બધા ઉપડિરેક્ટરીઓમાંથી છબીઓ સમાવેશ કરો:</string>
+  <string name="pref_shuffle_title">બેતરતીક્રમ.</string>
+  <string name="pref_shuffle_dlg">છબીઓની ક્રમને યાદૃચ્છિક રીતે ગોઠવો:</string>
+  <string name="toast_storage_permission_denied">સંગ્રહ માટેની પરવાનગી જરૂરી છે</string>
 </resources>

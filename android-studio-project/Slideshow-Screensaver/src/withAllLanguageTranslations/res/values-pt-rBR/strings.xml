@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Proteção de tela com apresentação de slides</string>
+  <string name="image_content_description">Foto</string>
+  <string name="pref_value_enabled">Ativado</string>
+  <string name="pref_value_disabled">Desativado</string>
+  <string name="pref_settings_title">Configurações da apresentação de slides</string>
+  <string name="pref_imageduration_title">Duração da imagem.</string>
+  <string name="pref_imageduration_dlg">Duração (em milissegundos) para exibir cada imagem:</string>
+  <string name="pref_wakeupafterduration_title">Acordar após um determinado período.</string>
+  <string name="pref_wakeupafterduration_dlg">Duração máxima (em minutos) para exibir a apresentação de slides:</string>
+  <string name="pref_usemediastore_title">Uso MediaStore prestador.</string>
+  <string name="pref_usemediastore_dlg">Mostrar imagens do Android índice de dispositivos de armazenamento conectados:</string>
+  <string name="pref_directoryselector_title">Caminho do diretório.</string>
+  <string name="pref_directoryselector_dlg">Diretório:</string>
+  <string name="pref_recursedirectory_title">Recorrer aos subdiretórios.</string>
+  <string name="pref_recursedirectory_dlg">Incluir imagens de todos os subdiretórios:</string>
+  <string name="pref_shuffle_title">Ordem aleatória.</string>
+  <string name="pref_shuffle_dlg">Misture aleatoriamente a ordem das imagens:</string>
+  <string name="toast_storage_permission_denied">É necessária permissão de armazenamento</string>
+</resources>

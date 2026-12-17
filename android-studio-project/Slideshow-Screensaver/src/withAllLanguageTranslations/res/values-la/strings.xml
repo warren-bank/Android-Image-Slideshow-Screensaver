@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Praesidium Monitorium Diapositivorum</string>
+  <string name="image_content_description">Imago</string>
+  <string name="pref_value_enabled">Activatus</string>
+  <string name="pref_value_disabled">Impeditus</string>
+  <string name="pref_settings_title">Configurationes Diaporamae</string>
+  <string name="pref_imageduration_title">Duratio imaginis.</string>
+  <string name="pref_imageduration_dlg">Duratio temporis (in millesimis secundis) Uniuscuiusque imaginis ostendere:</string>
+  <string name="pref_wakeupafterduration_title">Expergiscere post spatium.</string>
+  <string name="pref_wakeupafterduration_dlg">Maxima temporis duratio (paucis minutis) Praesentationem monstrare:</string>
+  <string name="pref_usemediastore_title">Utere MediaStore praebitor.</string>
+  <string name="pref_usemediastore_dlg">Monstra imagines ex Android Index instrumentorum repositionis adiunctorum:</string>
+  <string name="pref_directoryselector_title">Cursus directorii.</string>
+  <string name="pref_directoryselector_dlg">Directorium:</string>
+  <string name="pref_recursedirectory_title">Recurre in subdirectoria.</string>
+  <string name="pref_recursedirectory_dlg">Imagines ex omnibus subdirectoriis includere:</string>
+  <string name="pref_shuffle_title">Ordo fortuītus.</string>
+  <string name="pref_shuffle_dlg">Ordinem imaginum temere permisce.:</string>
+  <string name="toast_storage_permission_denied">Permissus repositionis requiritur.</string>
+</resources>

@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">投影片放映螢幕保護程式</string>
-  <string name="image_content_description">□</string>
+  <string name="app_name">幻燈片螢幕保護程式</string>
+  <string name="image_content_description">照片</string>
   <string name="pref_value_enabled">已啟用</string>
   <string name="pref_value_disabled">已停用</string>
-  <string name="pref_settings_title">投影片放映設定</string>
-  <string name="pref_imageduration_title">時間持續時間 (ms).</string>
-  <string name="pref_imageduration_dlg">輸入持續時間 (ms) 以顯示影像:</string>
-  <string name="pref_usemediastore_title">用 MediaStore 提供者.</string>
-  <string name="pref_usemediastore_dlg">從顯示影像 Android 已連接儲存裝置的索引:</string>
+  <string name="pref_settings_title">幻燈片設定</string>
+  <string name="pref_imageduration_title">影像播放時間.</string>
+  <string name="pref_imageduration_dlg">持續時間 (以毫秒為單位) 以顯示每張圖片:</string>
+  <string name="pref_wakeupafterduration_title">經過一段時間後醒來.</string>
+  <string name="pref_wakeupafterduration_dlg">最長持續時間 (以分鐘為單位) 顯示幻燈片:</string>
+  <string name="pref_usemediastore_title">用途 MediaStore 供應商.</string>
+  <string name="pref_usemediastore_dlg">顯示來自 Android 連接儲存裝置的索引:</string>
   <string name="pref_directoryselector_title">目錄路徑.</string>
   <string name="pref_directoryselector_dlg">目錄:</string>
-  <string name="pref_recursedirectory_title">遞迴至子目錄.</string>
-  <string name="pref_recursedirectory_dlg">包括來自所有子目錄的影像:</string>
+  <string name="pref_recursedirectory_title">遞迴處理子目錄.</string>
+  <string name="pref_recursedirectory_dlg">包含所有子目錄中的圖片:</string>
   <string name="pref_shuffle_title">隨機順序.</string>
-  <string name="pref_shuffle_dlg">隨機調整影像順序:</string>
-  <string name="toast_storage_permission_denied">需要儲存體許可權</string>
+  <string name="pref_shuffle_dlg">隨機打亂圖片的順序:</string>
+  <string name="toast_storage_permission_denied">需要儲存權限</string>
 </resources>

@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Trình chiếu</string>
-  <string name="image_content_description">Ảnh chụp</string>
-  <string name="pref_value_enabled">Ðã bật</string>
-  <string name="pref_value_disabled">Ðã tắt</string>
-  <string name="pref_settings_title">Thiết lập trình chiếu</string>
-  <string name="pref_imageduration_title">Thời gian thời gian (ms).</string>
-  <string name="pref_imageduration_dlg">Nhập thời gian thời gian (ms) để hiển thị ảnh:</string>
-  <string name="pref_usemediastore_title">Dùng MediaStore nhà cung cấp.</string>
-  <string name="pref_usemediastore_dlg">Hiện hình ảnh từ Android chỉ mục bộ lưu trư ̃ đính:</string>
-  <string name="pref_directoryselector_title">đường dẫn thư mục.</string>
-  <string name="pref_directoryselector_dlg">Thư mục:</string>
-  <string name="pref_recursedirectory_title">Đệ quy vào các thư mục con.</string>
-  <string name="pref_recursedirectory_dlg">Bao gồm ảnh từ mọi thư mục con:</string>
-  <string name="pref_shuffle_title">Lệnh ngẫu nhiên.</string>
-  <string name="pref_shuffle_dlg">Ngẫu nhiên xáo trộn thứ tự các hình ảnh:</string>
-  <string name="toast_storage_permission_denied">Yêu cầu bộ lưu trư ̃</string>
+  <string name="app_name">Trình chiếu làm hình nền bảo vệ màn hình</string>
+  <string name="image_content_description">Ảnh</string>
+  <string name="pref_value_enabled">Đã bật</string>
+  <string name="pref_value_disabled">Người khuyết tật</string>
+  <string name="pref_settings_title">Cài đặt trình chiếu</string>
+  <string name="pref_imageduration_title">Thời lượng hình ảnh.</string>
+  <string name="pref_imageduration_dlg">Thời gian (tính bằng mili giây) để hiển thị từng hình ảnh:</string>
+  <string name="pref_wakeupafterduration_title">Thức dậy sau khoảng thời gian.</string>
+  <string name="pref_wakeupafterduration_dlg">Thời gian tối đa (trong vài phút) để hiển thị trình chiếu:</string>
+  <string name="pref_usemediastore_title">Sử dụng MediaStore nhà cung cấp.</string>
+  <string name="pref_usemediastore_dlg">Hiển thị hình ảnh từ Android danh sách các thiết bị lưu trữ được kết nối:</string>
+  <string name="pref_directoryselector_title">Đường dẫn thư mục.</string>
+  <string name="pref_directoryselector_dlg">Danh bạ:</string>
+  <string name="pref_recursedirectory_title">Tìm kiếm đệ quy vào các thư mục con.</string>
+  <string name="pref_recursedirectory_dlg">Bao gồm các hình ảnh từ tất cả các thư mục con:</string>
+  <string name="pref_shuffle_title">Thứ tự ngẫu nhiên.</string>
+  <string name="pref_shuffle_dlg">Xáo trộn ngẫu nhiên thứ tự các hình ảnh:</string>
+  <string name="toast_storage_permission_denied">Cần có quyền truy cập bộ nhớ</string>
 </resources>

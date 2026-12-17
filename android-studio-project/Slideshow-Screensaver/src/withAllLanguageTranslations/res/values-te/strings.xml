@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Slideshow Screensaver</string>
-  <string name="image_content_description">ఫొటో</string>
-  <string name="pref_value_enabled">చేతనంచేయబడినది</string>
-  <string name="pref_value_disabled">అచేతనంName</string>
+  <string name="app_name">స్లైడ్‌షో స్క్రీన్‌సేవర్</string>
+  <string name="image_content_description">ఫోటో</string>
+  <string name="pref_value_enabled">ప్రారంభించబడింది</string>
+  <string name="pref_value_disabled">వికలాంగుడు</string>
   <string name="pref_settings_title">స్లైడ్‌షో సెట్టింగ్‌లు</string>
-  <string name="pref_imageduration_title">సమయ దురణం (ms).</string>
-  <string name="pref_imageduration_dlg">కాలవ్యవధి ప్రవేశపెట్టుము (ms) చిత్రాలు ప్రదర్శించుటకు:</string>
-  <string name="pref_usemediastore_title">వుపయోగించుము MediaStore ప్రొవైడర్.</string>
-  <string name="pref_usemediastore_dlg">చిత్రాలు చూపుము Android అనుసంధానించబడిన నిల్వల పరికరం:</string>
-  <string name="pref_directoryselector_title">డైరెక్టరీ దారి.</string>
-  <string name="pref_directoryselector_dlg">డైరెక్టరీ:</string>
-  <string name="pref_recursedirectory_title">ఉప డైరెక్టరీలలోకి పునరావృతం.</string>
-  <string name="pref_recursedirectory_dlg">అన్ని సబ్డైరెక్టరీల నుండి చిత్రాలను చేర్చుము:</string>
+  <string name="pref_imageduration_title">చిత్ర వ్యవధి.</string>
+  <string name="pref_imageduration_dlg">కాల వ్యవధి (మిల్లీసెకన్లలో) ప్రతి చిత్రాన్ని ప్రదర్శించడానికి:</string>
+  <string name="pref_wakeupafterduration_title">నిర్దిష్ట సమయం తర్వాత మేల్కొనండి.</string>
+  <string name="pref_wakeupafterduration_dlg">గరిష్ట సమయ వ్యవధి (నిమిషాల్లో) స్లైడ్‌షోను ప్రదర్శించడానికి:</string>
+  <string name="pref_usemediastore_title">ఉపయోగించు MediaStore అందించేవాడు.</string>
+  <string name="pref_usemediastore_dlg">నుండి చిత్రాలను చూపండి Android అటాచ్ చేయబడిన నిల్వ పరికరాల సూచిక:</string>
+  <string name="pref_directoryselector_title">డైరెక్టరీ మార్గం.</string>
+  <string name="pref_directoryselector_dlg">సూచిక:</string>
+  <string name="pref_recursedirectory_title">ఉపడైరెక్టరీలలోకి ప్రవేశించండి.</string>
+  <string name="pref_recursedirectory_dlg">అన్ని సబ్‌డైరెక్టరీల నుండి చిత్రాలను చేర్చండి:</string>
   <string name="pref_shuffle_title">యాదృచ్ఛిక క్రమం.</string>
-  <string name="pref_shuffle_dlg">చిత్రాల క్రమాన్ని యాదృచ్ఛికంగా షఫుల్ చేయండి:</string>
-  <string name="toast_storage_permission_denied">સંગ્રહ అనుమతి అవసరమవుతుంది</string>
+  <string name="pref_shuffle_dlg">చిత్రాల క్రమాన్ని యాదృచ్ఛికంగా కలపండి:</string>
+  <string name="toast_storage_permission_denied">శేఖరణా అనుమతి అవసరం</string>
 </resources>

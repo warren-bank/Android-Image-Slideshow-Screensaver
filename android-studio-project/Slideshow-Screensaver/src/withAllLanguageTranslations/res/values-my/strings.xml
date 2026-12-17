@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">စလိုက်စ်ရှိုး စကရင်းဆေဗာ</string>
+  <string name="image_content_description">ဓာတ်ပုံ</string>
+  <string name="pref_value_enabled">ဖွင့်ထားသည်</string>
+  <string name="pref_value_disabled">မသန်စွမ်းသူ</string>
+  <string name="pref_settings_title">စလိုက်ဒ်ရှိုးဆက်တင်များ</string>
+  <string name="pref_imageduration_title">ပုံ၏ ကြာမြင့်ချိန်.</string>
+  <string name="pref_imageduration_dlg">အချိန်ကြာမြင့်ချိန် (မီလီစက္ကန့်အတွင်း) ပုံတစ်ပုံချင်းစီကို ပြသရန်:</string>
+  <string name="pref_wakeupafterduration_title">ကြာမြင့်ချိန်ပြီးနောက် နိုးထပါ။.</string>
+  <string name="pref_wakeupafterduration_dlg">အများဆုံး အချိန်ကြာမြင့်မှု (မိနစ်အတွင်း) ဆလိုက်ဒ်ရှိုး ပြသရန်:</string>
+  <string name="pref_usemediastore_title">အသုံးပြုပါ MediaStore ပံ့ပိုးသူ.</string>
+  <string name="pref_usemediastore_dlg">မှ ပုံများကို ပြပါ။ Android ချိတ်ဆက်ထားသော သိုလှောင်ကိရိယာများ၏ အညွှန်း:</string>
+  <string name="pref_directoryselector_title">ဖိုလ်ဒါလမ်းကြောင်း.</string>
+  <string name="pref_directoryselector_dlg">စာရင်း:</string>
+  <string name="pref_recursedirectory_title">အောက်ပါ ဖိုလ်ဒါများထဲသို့ ထပ်မံဝင်ပါ။.</string>
+  <string name="pref_recursedirectory_dlg">အောက်ပါ ဒိုင်ရက်တိုရီများအားလုံးမှ ပုံများ ထည့်ပါ။:</string>
+  <string name="pref_shuffle_title">မစီစဉ်ထားသော အစီအစဉ်.</string>
+  <string name="pref_shuffle_dlg">ပုံများ၏ အစီအစဉ်ကို မှန်ကန်မရွေး ရောထည့်ပါ။:</string>
+  <string name="toast_storage_permission_denied">သိုလှောင်ခွင့် လိုအပ်ပါသည်။</string>
+</resources>

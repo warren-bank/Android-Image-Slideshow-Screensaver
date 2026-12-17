@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Slayd görkezilişli ekrany goragçy</string>
+  <string name="image_content_description">Surat</string>
+  <string name="pref_value_enabled">Işjeňleşdirildi</string>
+  <string name="pref_value_disabled">Maýyp</string>
+  <string name="pref_settings_title">Slayd görkezme sazlamalary</string>
+  <string name="pref_imageduration_title">Suratyň dowamlylygy.</string>
+  <string name="pref_imageduration_dlg">Wagt dowamlylygy (millisekundlarda) Her suraty görkezmek üçin:</string>
+  <string name="pref_wakeupafterduration_title">Möhlet gutarandan soň oýanmak.</string>
+  <string name="pref_wakeupafterduration_dlg">Iň ýokary wagt möhleti (minutlarda) Slayd görkezilişini görkezmek:</string>
+  <string name="pref_usemediastore_title">Ulanyň MediaStore beriji.</string>
+  <string name="pref_usemediastore_dlg">-den suratlary görkez Android Birikdirilen saklaýyş enjamlarynyň indeksi:</string>
+  <string name="pref_directoryselector_title">Katalog ýoly.</string>
+  <string name="pref_directoryselector_dlg">Katalog:</string>
+  <string name="pref_recursedirectory_title">Alt kotalara gaýtadan gir.</string>
+  <string name="pref_recursedirectory_dlg">Ähli alt galgalardan suratlary goşuň:</string>
+  <string name="pref_shuffle_title">Täsadüfi tertip.</string>
+  <string name="pref_shuffle_dlg">Suratlaryň tertibini tötänleýin garyşdyryň:</string>
+  <string name="toast_storage_permission_denied">Saklamak üçin rugsat gerek</string>
+</resources>

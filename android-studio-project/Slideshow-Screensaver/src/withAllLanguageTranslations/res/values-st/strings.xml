@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Sireletsi sa Skrine sa Pontšo ea Liselaete</string>
+  <string name="image_content_description">Senepe</string>
+  <string name="pref_value_enabled">E nolofalitsoe</string>
+  <string name="pref_value_disabled">O na le bokooa</string>
+  <string name="pref_settings_title">Litlhophiso tsa pontšo ea li-slide</string>
+  <string name="pref_imageduration_title">Nako ea setšoantšo.</string>
+  <string name="pref_imageduration_dlg">Nako e nkang (ka milisekonte) Ho bontsha setšoantšo ka seng:</string>
+  <string name="pref_wakeupafterduration_title">Tsoha kamora nako e behilweng.</string>
+  <string name="pref_wakeupafterduration_dlg">Nako e fetisisang (ka metsotso) Ho bontsha pontsho ya diselaete:</string>
+  <string name="pref_usemediastore_title">Tšebeliso MediaStore Mofani.</string>
+  <string name="pref_usemediastore_dlg">Bontša litšoantšo ho tsoa ho Android Lenane la lisebelisoa tsa polokelo tse hoketsoeng:</string>
+  <string name="pref_directoryselector_title">Tsela ea polokelo.</string>
+  <string name="pref_directoryselector_dlg">Lethathamo:</string>
+  <string name="pref_recursedirectory_title">Kena ka har\'a litokomane tse ka tlase.</string>
+  <string name="pref_recursedirectory_dlg">Kenyelletsa litšoantšo tse tsoang ho li-subdirectory kaofela:</string>
+  <string name="pref_shuffle_title">Tlhahlamano e sa khethuoang.</string>
+  <string name="pref_shuffle_dlg">Hlophisa litšoantšo ka tatellano e sa reroang.:</string>
+  <string name="toast_storage_permission_denied">Ho hlokahala tumello ea polokelo.</string>
+</resources>

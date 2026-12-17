@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Слидшоу чувач на екранот</string>
+  <string name="image_content_description">Фото</string>
+  <string name="pref_value_enabled">Овозможено</string>
+  <string name="pref_value_disabled">Оневозможено</string>
+  <string name="pref_settings_title">Поставки за слајдшоу</string>
+  <string name="pref_imageduration_title">Времетраење на сликата.</string>
+  <string name="pref_imageduration_dlg">Времетраење (во милисекунди) да ја прикаже секоја слика:</string>
+  <string name="pref_wakeupafterduration_title">Разбуди се по истекот на времето.</string>
+  <string name="pref_wakeupafterduration_dlg">Максимално времетраење (во минути) да прикаже слајд-шоу:</string>
+  <string name="pref_usemediastore_title">Користи MediaStore давач.</string>
+  <string name="pref_usemediastore_dlg">Прикажи слики од Android индекс на прикачени уреди за складирање:</string>
+  <string name="pref_directoryselector_title">Патека до директориумот.</string>
+  <string name="pref_directoryselector_dlg">Именник:</string>
+  <string name="pref_recursedirectory_title">Влегување во поддиректориуми.</string>
+  <string name="pref_recursedirectory_dlg">Вклучи слики од сите поддиректориуми:</string>
+  <string name="pref_shuffle_title">Случаен редослед.</string>
+  <string name="pref_shuffle_dlg">Случајно измешајте го редоследот на сликите:</string>
+  <string name="toast_storage_permission_denied">Потребно е одобрение за складирање</string>
+</resources>

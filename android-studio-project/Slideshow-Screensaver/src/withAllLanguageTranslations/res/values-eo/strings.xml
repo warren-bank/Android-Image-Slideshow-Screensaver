@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Diapozitiva prezento kiel ekransalutilo</string>
+  <string name="image_content_description">Foto</string>
+  <string name="pref_value_enabled">Aktivigita</string>
+  <string name="pref_value_disabled">Handikapita</string>
+  <string name="pref_settings_title">Agordoj de bildoprezentado</string>
+  <string name="pref_imageduration_title">Daŭro de bildo.</string>
+  <string name="pref_imageduration_dlg">Tempodaŭro (en milisekundoj) montri ĉiun bildon:</string>
+  <string name="pref_wakeupafterduration_title">Vekiĝu post daŭro.</string>
+  <string name="pref_wakeupafterduration_dlg">Maksimuma tempodaŭro (en minutoj) Montri la bildoprezenton:</string>
+  <string name="pref_usemediastore_title">Uzu MediaStore provizanto.</string>
+  <string name="pref_usemediastore_dlg">Montru bildojn el la Android indekso de aldonitaj stokaparatoj:</string>
+  <string name="pref_directoryselector_title">Dosierujovojo.</string>
+  <string name="pref_directoryselector_dlg">Adresaro:</string>
+  <string name="pref_recursedirectory_title">Rekursi en subdosierujojn.</string>
+  <string name="pref_recursedirectory_dlg">Inkluzivu bildojn el ĉiuj subdosierujoj:</string>
+  <string name="pref_shuffle_title">Hazarda ordo.</string>
+  <string name="pref_shuffle_dlg">Hazarde miksigu la ordon de bildoj.:</string>
+  <string name="toast_storage_permission_denied">Postulas permeson por stokado.</string>
+</resources>

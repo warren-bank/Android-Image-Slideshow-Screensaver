@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Peperangan Layar Slideshow</string>
+  <string name="image_content_description">Foto</string>
+  <string name="pref_value_enabled">Diaktifake</string>
+  <string name="pref_value_disabled">Cacat</string>
+  <string name="pref_settings_title">Setelan Slideshow</string>
+  <string name="pref_imageduration_title">Durasi gambar.</string>
+  <string name="pref_imageduration_dlg">Wektu suwene (ing milidetik) kanggo nampilake saben gambar:</string>
+  <string name="pref_wakeupafterduration_title">Bangun sawisé suwéné.</string>
+  <string name="pref_wakeupafterduration_dlg">Wates wektu maksimal (ing sawetara menit) Pamerake slideshow:</string>
+  <string name="pref_usemediastore_title">Gunakake MediaStore panyedhiya.</string>
+  <string name="pref_usemediastore_dlg">Tampilake gambar saka Android Dhaptar piranti panyimpenan sing disambung:</string>
+  <string name="pref_directoryselector_title">Jalan direktori.</string>
+  <string name="pref_directoryselector_dlg">Direktori:</string>
+  <string name="pref_recursedirectory_title">Mlebu menyang subdirektori.</string>
+  <string name="pref_recursedirectory_dlg">Kalebu gambar saka kabeh subdirektori:</string>
+  <string name="pref_shuffle_title">Urutan acak.</string>
+  <string name="pref_shuffle_dlg">acakake urutan gambar sacara acak:</string>
+  <string name="toast_storage_permission_denied">Ijin panyimpenan dibutuhake</string>
+</resources>

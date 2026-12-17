@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">د سلایډ شو سکرین سیور</string>
+  <string name="image_content_description">عکس</string>
+  <string name="pref_value_enabled">فعال شوی</string>
+  <string name="pref_value_disabled">معلول</string>
+  <string name="pref_settings_title">د سلایډ شو ترتیبات</string>
+  <string name="pref_imageduration_title">د انځور موده.</string>
+  <string name="pref_imageduration_dlg">د وخت موده (په ملی ثانیو کې) هر انځور وښایاست:</string>
+  <string name="pref_wakeupafterduration_title">له مودې وروسته راویښ شه.</string>
+  <string name="pref_wakeupafterduration_dlg">تر ټولو اوږد موده (په څو دقیقو کې) سلایډ شو وښایاست:</string>
+  <string name="pref_usemediastore_title">کارول MediaStore چمتو کوونکی.</string>
+  <string name="pref_usemediastore_dlg">له ... څخه انځورونه وښایاست Android د نښلول شویو ذخیرې وسیلو نوملړ:</string>
+  <string name="pref_directoryselector_title">د ډایرکټرۍ لاره.</string>
+  <string name="pref_directoryselector_dlg">فهرست:</string>
+  <string name="pref_recursedirectory_title">فرعي فولډرونو ته ورګرځئ.</string>
+  <string name="pref_recursedirectory_dlg">له ټولو فرعي فولډرونو څخه انځورونه شامل کړئ:</string>
+  <string name="pref_shuffle_title">تصادفي ترتیب.</string>
+  <string name="pref_shuffle_dlg">د انځورونو ترتیب په تصادفي ډول ګډوئ:</string>
+  <string name="toast_storage_permission_denied">د ذخیرې اجازه اړینه ده</string>
+</resources>

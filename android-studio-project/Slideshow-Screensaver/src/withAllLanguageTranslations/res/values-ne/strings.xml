@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">स्लाइड स्क्रीनसेभर</string>
+  <string name="app_name">स्लाइडशो स्क्रिनसेभर</string>
   <string name="image_content_description">फोटो</string>
-  <string name="pref_value_enabled">सक्षम पारिएको</string>
-  <string name="pref_value_disabled">अक्षम पारिएको</string>
-  <string name="pref_settings_title">स्लाइड सेटिङ</string>
-  <string name="pref_imageduration_title">समय अवधि (ms).</string>
-  <string name="pref_imageduration_dlg">समय अवधि प्रविष्ट गर्नुहोस् (ms) छविहरू प्रदर्शन गर्न:</string>
+  <string name="pref_value_enabled">सक्रिय</string>
+  <string name="pref_value_disabled">अशक्त</string>
+  <string name="pref_settings_title">स्लाइडशो सेटिङहरू</string>
+  <string name="pref_imageduration_title">छविको अवधि.</string>
+  <string name="pref_imageduration_dlg">समय अवधि (मिलिसेकेन्डमा) प्रत्येक छवि प्रदर्शन गर्न:</string>
+  <string name="pref_wakeupafterduration_title">अवधि पछि ब्यूँझनुहोस्.</string>
+  <string name="pref_wakeupafterduration_dlg">अधिकतम समय अवधि (केही मिनेटमा) स्लाइड शो प्रदर्शन गर्न:</string>
   <string name="pref_usemediastore_title">प्रयोग गर्नुहोस् MediaStore प्रदायक.</string>
-  <string name="pref_usemediastore_dlg">यसबाट छविहरू देखाउनुहोस् Android संलग्न भण्डारण यन्त्रहरूको अनुक्रमणिका:</string>
-  <string name="pref_directoryselector_title">डाइरेक्टरी मार्ग.</string>
-  <string name="pref_directoryselector_dlg">डाइरेक्टरी:</string>
-  <string name="pref_recursedirectory_title">उपडाइरेक्टरीहरूमा पुनरावृत्ति गर्नुहोस्.</string>
-  <string name="pref_recursedirectory_dlg">सबै उपडाइरेक्टरीबाट छविहरू समावेश गर्नुहोस्:</string>
+  <string name="pref_usemediastore_dlg">बाट छविहरू देखाउनुहोस् Android संलग्न भण्डारण उपकरणहरूको सूची:</string>
+  <string name="pref_directoryselector_title">निर्देशिका पथ.</string>
+  <string name="pref_directoryselector_dlg">सूची:</string>
+  <string name="pref_recursedirectory_title">उपनिर्देशिकाहरूमा प्रवेश गर्नुहोस्.</string>
+  <string name="pref_recursedirectory_dlg">सबै उपनिर्देशिकाहरूबाट छविहरू समावेश गर्नुहोस्:</string>
   <string name="pref_shuffle_title">अनियमित क्रम.</string>
-  <string name="pref_shuffle_dlg">अनियमित रूपमा छविको क्रमबद्ध गर्नुहोस्:</string>
+  <string name="pref_shuffle_dlg">तस्वीरहरूको क्रमलाई अनियमित रूपमा फेरबदल गर्नुहोस्।:</string>
   <string name="toast_storage_permission_denied">भण्डारण अनुमति आवश्यक छ</string>
 </resources>

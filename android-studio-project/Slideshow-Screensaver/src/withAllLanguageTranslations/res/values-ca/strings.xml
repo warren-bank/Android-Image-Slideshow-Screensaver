@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Protector de pantalla de diapositives</string>
+  <string name="image_content_description">Foto</string>
+  <string name="pref_value_enabled">Activat</string>
+  <string name="pref_value_disabled">Discapacitat</string>
+  <string name="pref_settings_title">Configuració de la presentació de diapositives</string>
+  <string name="pref_imageduration_title">Durada de la imatge.</string>
+  <string name="pref_imageduration_dlg">Durada del temps (en mil·lisegons) per mostrar cada imatge:</string>
+  <string name="pref_wakeupafterduration_title">Desperta després de la durada.</string>
+  <string name="pref_wakeupafterduration_dlg">Durada màxima (en minuts) per mostrar la presentació de diapositives:</string>
+  <string name="pref_usemediastore_title">Ús MediaStore proveïdor.</string>
+  <string name="pref_usemediastore_dlg">Mostra imatges de la Android índex de dispositius d\'emmagatzematge adjunts:</string>
+  <string name="pref_directoryselector_title">Caminada del directori.</string>
+  <string name="pref_directoryselector_dlg">Directori:</string>
+  <string name="pref_recursedirectory_title">Recursar subdirectoris.</string>
+  <string name="pref_recursedirectory_dlg">Incloure imatges de tots els subdirectoris:</string>
+  <string name="pref_shuffle_title">Ordre aleatori.</string>
+  <string name="pref_shuffle_dlg">Barreja aleatòriament l\'ordre de les imatges:</string>
+  <string name="toast_storage_permission_denied">Es requereix permís d\'emmagatzematge</string>
+</resources>

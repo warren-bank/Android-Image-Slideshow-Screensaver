@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Waññikaayu nataal</string>
+  <string name="image_content_description">Nataal</string>
+  <string name="pref_value_enabled">Taxawu na</string>
+  <string name="pref_value_disabled">Am laago</string>
+  <string name="pref_settings_title">Tànneefi diaporama</string>
+  <string name="pref_imageduration_title">Yàggayu nataal bi.</string>
+  <string name="pref_imageduration_dlg">Diirub jamono (ci ay milisegond) Wone nataal bu nekk:</string>
+  <string name="pref_wakeupafterduration_title">Yewwu ginnaaw diirub.</string>
+  <string name="pref_wakeupafterduration_dlg">Diir bi gën a guddu (ci ay simili) Wone nataal yi:</string>
+  <string name="pref_usemediastore_title">Jëfandikoo MediaStore Ki joxe.</string>
+  <string name="pref_usemediastore_dlg">Wone nataal yi ci Android Limub aparey yu dencukaay yu ñu boole:</string>
+  <string name="pref_directoryselector_title">Yoonu dosiye bi.</string>
+  <string name="pref_directoryselector_dlg">Dàllu:</string>
+  <string name="pref_recursedirectory_title">Dugg ci biir dosiye yu ndaw yi.</string>
+  <string name="pref_recursedirectory_dlg">Boolel nataal yi ci dosiye yu ndaw yépp.:</string>
+  <string name="pref_shuffle_title">Toppante gu ñàkk tektal.</string>
+  <string name="pref_shuffle_dlg">Jalasal toppanteg nataal yi ci anam gu jaaxaan.:</string>
+  <string name="toast_storage_permission_denied">Dañoo laaj ndigal ngir denc.</string>
+</resources>

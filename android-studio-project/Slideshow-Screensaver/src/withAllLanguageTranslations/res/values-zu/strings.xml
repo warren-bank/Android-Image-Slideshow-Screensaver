@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Isivikeli-skrini se-slideshow</string>
+  <string name="image_content_description">Isithombe</string>
+  <string name="pref_value_enabled">Kuvunyelwe</string>
+  <string name="pref_value_disabled">Okukhubazekile</string>
+  <string name="pref_settings_title">Izilungiselelo zesilayidi</string>
+  <string name="pref_imageduration_title">Isikhathi somfanekiso.</string>
+  <string name="pref_imageduration_dlg">Isikhathi eside (ngemilisekhondi) ukubonisa isithombe ngasinye:</string>
+  <string name="pref_wakeupafterduration_title">Vuka ngemva kwesikhathi esithile.</string>
+  <string name="pref_wakeupafterduration_dlg">Isikhathi eside kakhulu (ngemizuzu) ukubonisa isilayidishowu:</string>
+  <string name="pref_usemediastore_title">Sebenzisa MediaStore umhlinzeki.</string>
+  <string name="pref_usemediastore_dlg">Bonisa izithombe ezivela ku- Android uhlu lwamadivayisi wokugcina afakwe:</string>
+  <string name="pref_directoryselector_title">Indlela yefolda.</string>
+  <string name="pref_directoryselector_dlg">Uhlu:</string>
+  <string name="pref_recursedirectory_title">Buyela emafolda angaphansi.</string>
+  <string name="pref_recursedirectory_dlg">Faka izithombe ezivela kuzo zonke izifinyezo zangaphansi:</string>
+  <string name="pref_shuffle_title">Ukuhlelwa okungahleliwe.</string>
+  <string name="pref_shuffle_dlg">Xova ngokungahleliwe ukuhleleka kwezithombe:</string>
+  <string name="toast_storage_permission_denied">Imvume yokugcina idingeka</string>
+</resources>

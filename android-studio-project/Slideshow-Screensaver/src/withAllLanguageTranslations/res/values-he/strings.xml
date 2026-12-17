@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">מצגת שקופיות של מצגת</string>
+  <string name="app_name">שומר מסך מסוג מצגת שקופיות</string>
   <string name="image_content_description">תמונה</string>
   <string name="pref_value_enabled">מופעל</string>
-  <string name="pref_value_disabled">מושבת</string>
+  <string name="pref_value_disabled">מוגבלים</string>
   <string name="pref_settings_title">הגדרות מצגת שקופיות</string>
-  <string name="pref_imageduration_title">משך זמן (ms).</string>
-  <string name="pref_imageduration_dlg">משך הזמן של Enter (ms) להצגת תמונות:</string>
+  <string name="pref_imageduration_title">משך התמונה.</string>
+  <string name="pref_imageduration_dlg">משך הזמן (במילי-שניות) כדי להציג כל תמונה:</string>
+  <string name="pref_wakeupafterduration_title">להתעורר לאחר פרק זמן מסוים.</string>
+  <string name="pref_wakeupafterduration_dlg">משך הזמן המרבי (בדקות) כדי להציג מצגת שקופיות:</string>
   <string name="pref_usemediastore_title">שימוש MediaStore ספק.</string>
-  <string name="pref_usemediastore_dlg">הצגת תמונות מתוך ה - Android אינדקס של התקני אחסון מצורפים:</string>
-  <string name="pref_directoryselector_title">נתיב מדריך.</string>
-  <string name="pref_directoryselector_dlg">מדריך:</string>
-  <string name="pref_recursedirectory_title">חזרה לתת-מדריכים.</string>
-  <string name="pref_recursedirectory_dlg">הכללת תמונות מכל התת-מדריכים:</string>
+  <string name="pref_usemediastore_dlg">הצג תמונות מה- Android אינדקס של התקני אחסון מחוברים:</string>
+  <string name="pref_directoryselector_title">נתיב התיקייה.</string>
+  <string name="pref_directoryselector_dlg">אינדקס:</string>
+  <string name="pref_recursedirectory_title">לעבור באופן רקורסיבי לתתי-תיקיות.</string>
+  <string name="pref_recursedirectory_dlg">כלול תמונות מכל התיקיות המשנה:</string>
   <string name="pref_shuffle_title">סדר אקראי.</string>
-  <string name="pref_shuffle_dlg">דשדוש אקראי סדר התמונות:</string>
-  <string name="toast_storage_permission_denied">דרושה הרשאת אחסון</string>
+  <string name="pref_shuffle_dlg">לערבב את סדר התמונות באופן אקראי:</string>
+  <string name="toast_storage_permission_denied">נדרשת הרשאת אחסון</string>
 </resources>

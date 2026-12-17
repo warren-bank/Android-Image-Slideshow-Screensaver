@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Slideshow screensaver</string>
-  <string name="image_content_description">Slika</string>
+  <string name="app_name">Slideshow čuvar ekrana</string>
+  <string name="image_content_description">Fotografija</string>
   <string name="pref_value_enabled">Omogućeno</string>
-  <string name="pref_value_disabled">Onemogućeno</string>
-  <string name="pref_settings_title">Postavke dijaprojekcije</string>
-  <string name="pref_imageduration_title">Vrijeme Trajanja (ms).</string>
-  <string name="pref_imageduration_dlg">Unesite vrijeme trajanja (ms) za prikaz slika:</string>
-  <string name="pref_usemediastore_title">Koristi MediaStore davatelj.</string>
-  <string name="pref_usemediastore_dlg">Pokaži slike iz Android indeks pripojenih memorijskih uređaja:</string>
+  <string name="pref_value_disabled">Onesposobljen</string>
+  <string name="pref_settings_title">Postavke slajd-šoua</string>
+  <string name="pref_imageduration_title">Trajanje slike.</string>
+  <string name="pref_imageduration_dlg">Trajanje (u milisekundama) prikazati svaku sliku:</string>
+  <string name="pref_wakeupafterduration_title">Probuditi se nakon trajanja.</string>
+  <string name="pref_wakeupafterduration_dlg">Najduži mogući trajanje (za nekoliko minuta) prikaži slajd-šou:</string>
+  <string name="pref_usemediastore_title">Upotrebljavati MediaStore pružatelj.</string>
+  <string name="pref_usemediastore_dlg">Prikaži slike iz Android indeks priključenih uređaja za pohranu:</string>
   <string name="pref_directoryselector_title">Staza direktorija.</string>
-  <string name="pref_directoryselector_dlg">Direktorij:</string>
-  <string name="pref_recursedirectory_title">Rekurse u poddirektorije.</string>
+  <string name="pref_directoryselector_dlg">Imendan:</string>
+  <string name="pref_recursedirectory_title">Recursija u poddirektorije.</string>
   <string name="pref_recursedirectory_dlg">Uključi slike iz svih poddirektorija:</string>
-  <string name="pref_shuffle_title">Slučajna naredba.</string>
-  <string name="pref_shuffle_dlg">Nasumično miješanje redoslijeda slika:</string>
-  <string name="toast_storage_permission_denied">Potrebna je dozvola za pohranu podataka</string>
+  <string name="pref_shuffle_title">Nasumičan redoslijed.</string>
+  <string name="pref_shuffle_dlg">Nasumično promiješajte redoslijed slika.:</string>
+  <string name="toast_storage_permission_denied">Potreban je dozvoljen pristup za pohranu</string>
 </resources>

@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">SliseslieScreivaver</string>
-  <string name="image_content_description">الصورة</string>
-  <string name="pref_value_enabled">متاح</string>
-  <string name="pref_value_disabled">غير متاح</string>
-  <string name="pref_settings_title">محددات الشرائح</string>
-  <string name="pref_imageduration_title">الفترة الزمنية (ms).</string>
-  <string name="pref_imageduration_dlg">أدخل الفترة الزمنية (ms) لعرض صور:</string>
-  <string name="pref_usemediastore_title">الاستخدام MediaStore جهة اتاحة.</string>
-  <string name="pref_usemediastore_dlg">عرض صور من Android فهرس أجهزة التخزين المرفقة:</string>
+  <string name="app_name">شاشة توقف عرض الشرائح</string>
+  <string name="image_content_description">صورة</string>
+  <string name="pref_value_enabled">ممكّن</string>
+  <string name="pref_value_disabled">ذوو الإعاقة</string>
+  <string name="pref_settings_title">إعدادات عرض الشرائح</string>
+  <string name="pref_imageduration_title">مدة عرض الصورة.</string>
+  <string name="pref_imageduration_dlg">المدة الزمنية (بالمللي ثانية) لعرض كل صورة:</string>
+  <string name="pref_wakeupafterduration_title">الاستيقاظ بعد مرور فترة زمنية.</string>
+  <string name="pref_wakeupafterduration_dlg">المدة الزمنية القصوى (في غضون دقائق) لعرض عرض الشرائح:</string>
+  <string name="pref_usemediastore_title">الاستخدام MediaStore المزود.</string>
+  <string name="pref_usemediastore_dlg">عرض الصور من Android فهرس أجهزة التخزين المتصلة:</string>
   <string name="pref_directoryselector_title">مسار الدليل.</string>
   <string name="pref_directoryselector_dlg">الدليل:</string>
-  <string name="pref_recursedirectory_title">Recurse داخل الأدلة الفرعية.</string>
-  <string name="pref_recursedirectory_dlg">تضمين صور من كل الأدلة الفرعية:</string>
+  <string name="pref_recursedirectory_title">التنقل بشكل متكرر داخل المجلدات الفرعية.</string>
+  <string name="pref_recursedirectory_dlg">تضمين الصور الموجودة في جميع الدلائل الفرعية:</string>
   <string name="pref_shuffle_title">ترتيب عشوائي.</string>
-  <string name="pref_shuffle_dlg">خلط عشوائي لترتيب الصور:</string>
-  <string name="toast_storage_permission_denied">تصريح التخزين مطلوب</string>
+  <string name="pref_shuffle_dlg">ترتيب الصور بشكل عشوائي:</string>
+  <string name="toast_storage_permission_denied">يلزم الحصول على إذن التخزين</string>
 </resources>

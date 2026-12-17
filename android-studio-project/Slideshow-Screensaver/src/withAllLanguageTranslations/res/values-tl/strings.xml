@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Slideshow na panlinis-screen</string>
+  <string name="image_content_description">Larawan</string>
+  <string name="pref_value_enabled">Nakapagana</string>
+  <string name="pref_value_disabled">May kapansanan</string>
+  <string name="pref_settings_title">Mga Setting ng Slideshow</string>
+  <string name="pref_imageduration_title">Tagal ng imahe.</string>
+  <string name="pref_imageduration_dlg">Tagal ng oras (sa milisekundo) upang ipakita ang bawat imahe:</string>
+  <string name="pref_wakeupafterduration_title">Gisingin pagkatapos ng tagal.</string>
+  <string name="pref_wakeupafterduration_dlg">Pinakamahabang tagal ng oras (sa loob ng ilang minuto) Upang ipakita ang slideshow:</string>
+  <string name="pref_usemediastore_title">Gamitin MediaStore Tagapagbigay.</string>
+  <string name="pref_usemediastore_dlg">Ipakita ang mga imahe mula sa Android Talaan ng mga nakakabit na aparato ng imbakan:</string>
+  <string name="pref_directoryselector_title">Daan ng direktoryo.</string>
+  <string name="pref_directoryselector_dlg">Direktoryo:</string>
+  <string name="pref_recursedirectory_title">Mag-recurse sa mga subdirektoryo.</string>
+  <string name="pref_recursedirectory_dlg">Isama ang mga larawan mula sa lahat ng mga subdirektoryo:</string>
+  <string name="pref_shuffle_title">Pabigla-biglang pagkakasunod-sunod.</string>
+  <string name="pref_shuffle_dlg">Ihalo nang random ang pagkakasunod-sunod ng mga larawan.:</string>
+  <string name="toast_storage_permission_denied">Kinakailangan ang pahintulot sa pag-iimbak.</string>
+</resources>

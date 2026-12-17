@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Curseur de diaporama</string>
+  <string name="app_name">Écran de veille sous forme de diaporama</string>
   <string name="image_content_description">Photo</string>
   <string name="pref_value_enabled">Activé</string>
-  <string name="pref_value_disabled">Désactivé</string>
-  <string name="pref_settings_title">Paramètres de diaporama</string>
-  <string name="pref_imageduration_title">Durée (ms).</string>
-  <string name="pref_imageduration_dlg">Entrez la durée (ms) pour afficher des images:</string>
-  <string name="pref_usemediastore_title">Utiliser MediaStore fournisseur.</string>
-  <string name="pref_usemediastore_dlg">Afficher les images du Android index des unités de stockage connectées:</string>
-  <string name="pref_directoryselector_title">Chemin du répertoire.</string>
+  <string name="pref_value_disabled">Personnes handicapées</string>
+  <string name="pref_settings_title">Paramètres du diaporama</string>
+  <string name="pref_imageduration_title">Durée de l\'image.</string>
+  <string name="pref_imageduration_dlg">Durée (en millisecondes) pour afficher chaque image:</string>
+  <string name="pref_wakeupafterduration_title">Se réveiller après un certain temps.</string>
+  <string name="pref_wakeupafterduration_dlg">Durée maximale (en quelques minutes) pour lancer le diaporama:</string>
+  <string name="pref_usemediastore_title">Utilisation MediaStore fournisseur.</string>
+  <string name="pref_usemediastore_dlg">Afficher les images de la Android liste des périphériques de stockage connectés:</string>
+  <string name="pref_directoryselector_title">Chemin d\'accès au répertoire.</string>
   <string name="pref_directoryselector_dlg">Répertoire:</string>
-  <string name="pref_recursedirectory_title">Récurse dans les sous-répertoires.</string>
-  <string name="pref_recursedirectory_dlg">Inclure des images de tous les sous-répertoires:</string>
+  <string name="pref_recursedirectory_title">Parcourir les sous-répertoires.</string>
+  <string name="pref_recursedirectory_dlg">Inclure les images de tous les sous-répertoires:</string>
   <string name="pref_shuffle_title">Ordre aléatoire.</string>
-  <string name="pref_shuffle_dlg">Mélangez aléatoirement l\'ordre des images:</string>
-  <string name="toast_storage_permission_denied">Une autorisation de stockage est requise</string>
+  <string name="pref_shuffle_dlg">Mélanger aléatoirement l\'ordre des images:</string>
+  <string name="toast_storage_permission_denied">Une autorisation d\'accès au stockage est requise</string>
 </resources>

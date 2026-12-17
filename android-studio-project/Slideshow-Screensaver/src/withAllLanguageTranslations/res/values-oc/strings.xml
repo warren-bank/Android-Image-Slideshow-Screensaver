@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Diapositivas salvagarda d\'ecran</string>
+  <string name="image_content_description">Fotografia</string>
+  <string name="pref_value_enabled">Activat</string>
+  <string name="pref_value_disabled">Andicapat</string>
+  <string name="pref_settings_title">Paramètres de la presentacion</string>
+  <string name="pref_imageduration_title">Durada de l\'imatge.</string>
+  <string name="pref_imageduration_dlg">Durada del temps (en millisegondas) afichar cada imatge:</string>
+  <string name="pref_wakeupafterduration_title">Desrevelhar aprèp la durada.</string>
+  <string name="pref_wakeupafterduration_dlg">Durada maxima (en qualques minutas) afichar la presentacion:</string>
+  <string name="pref_usemediastore_title">Utilizar MediaStore fornidor.</string>
+  <string name="pref_usemediastore_dlg">Mostrar d\'imatges del Android indèx dels aparelhs d\'emmagazinatge connectats:</string>
+  <string name="pref_directoryselector_title">Percors del repertòri.</string>
+  <string name="pref_directoryselector_dlg">Directòri:</string>
+  <string name="pref_recursedirectory_title">Recursar dins los subdirectòris.</string>
+  <string name="pref_recursedirectory_dlg">Inclure las imatges de totes los sosdirectòris:</string>
+  <string name="pref_shuffle_title">Òrdre aleatòri.</string>
+  <string name="pref_shuffle_dlg">Barreja aleatòriament l\'òrdre de las imatges.:</string>
+  <string name="toast_storage_permission_denied">La permission d\'emmagazinatge es necessària</string>
+</resources>

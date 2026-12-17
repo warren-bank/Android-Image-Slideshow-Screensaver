@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Protector de pantalla de diapositivas</string>
+  <string name="image_content_description">Foto</string>
+  <string name="pref_value_enabled">Activau</string>
+  <string name="pref_value_disabled">Discapacitau</string>
+  <string name="pref_settings_title">Configuración d\'a presentación de diapositivas</string>
+  <string name="pref_imageduration_title">Durada d\'a imachen.</string>
+  <string name="pref_imageduration_dlg">Durada d\'o tiempo (en milisegundos) amostrar cada imachen:</string>
+  <string name="pref_wakeupafterduration_title">Dispertar dimpués d\'a duración.</string>
+  <string name="pref_wakeupafterduration_dlg">Durada maxima (en minutos) amostrar a presentación:</string>
+  <string name="pref_usemediastore_title">Uso MediaStore Proveedur.</string>
+  <string name="pref_usemediastore_dlg">Amostrar imáchens d\'o Android endiz d\'os dispositivos d\'almagazenache adchuntos:</string>
+  <string name="pref_directoryselector_title">Camín d\'o directorio.</string>
+  <string name="pref_directoryselector_dlg">Directorio:</string>
+  <string name="pref_recursedirectory_title">Recursar en os subdirectorios.</string>
+  <string name="pref_recursedirectory_dlg">Incluyir imáchens de toz os subdirectorios:</string>
+  <string name="pref_shuffle_title">Orden aleatorio.</string>
+  <string name="pref_shuffle_dlg">Barreixar aleatoriament l\'orden d\'as imáchens:</string>
+  <string name="toast_storage_permission_denied">Se requiere premiso d\'almagazenache</string>
+</resources>

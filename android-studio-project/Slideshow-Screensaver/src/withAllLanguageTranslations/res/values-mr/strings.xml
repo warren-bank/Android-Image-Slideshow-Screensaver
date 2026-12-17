@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">स्लाइडशो स्क्रीनसेव्हर</string>
+  <string name="image_content_description">फोटो</string>
+  <string name="pref_value_enabled">सक्रिय</string>
+  <string name="pref_value_disabled">अपंग</string>
+  <string name="pref_settings_title">स्लाइडशो सेटिंग्ज</string>
+  <string name="pref_imageduration_title">प्रतिमेची कालावधी.</string>
+  <string name="pref_imageduration_dlg">वेळ कालावधी (मिलिसेकंदात) प्रत्येक प्रतिमा प्रदर्शित करण्यासाठी:</string>
+  <string name="pref_wakeupafterduration_title">कालावधीनंतर जाग व्हा.</string>
+  <string name="pref_wakeupafterduration_dlg">कमाल कालावधी (मिनिटांत) स्लाइडशो दाखवा:</string>
+  <string name="pref_usemediastore_title">वापर MediaStore पुरवठादार.</string>
+  <string name="pref_usemediastore_dlg">कडून प्रतिमा दाखवा Android जोडलेल्या संग्रहण उपकरणांची निर्देशिका:</string>
+  <string name="pref_directoryselector_title">निर्देशिका मार्ग.</string>
+  <string name="pref_directoryselector_dlg">सूची:</string>
+  <string name="pref_recursedirectory_title">उपनिर्देशिकेत प्रवेश करा.</string>
+  <string name="pref_recursedirectory_dlg">सर्व उपनिर्देशिकांमधील प्रतिमा समाविष्ट करा:</string>
+  <string name="pref_shuffle_title">यादृच्छिक क्रम.</string>
+  <string name="pref_shuffle_dlg">प्रतिमांच्या क्रमाचे यादृच्छिकपणे फेरफार करा:</string>
+  <string name="toast_storage_permission_denied">संग्रहण परवानगी आवश्यक आहे</string>
+</resources>

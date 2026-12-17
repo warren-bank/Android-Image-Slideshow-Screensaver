@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Слайд-шоу-абаронца экрана</string>
+  <string name="image_content_description">Фота</string>
+  <string name="pref_value_enabled">Уключана</string>
+  <string name="pref_value_disabled">Абмежаваныя магчымасці</string>
+  <string name="pref_settings_title">Налады слайд-шоу</string>
+  <string name="pref_imageduration_title">Працягласць выявы.</string>
+  <string name="pref_imageduration_dlg">Працягласць часу (у мілісекундах) паказаць кожны малюнак:</string>
+  <string name="pref_wakeupafterduration_title">Прачнуцца пасля працягласці.</string>
+  <string name="pref_wakeupafterduration_dlg">Максімальная працягласць часу (праз некалькі хвілін) Паказаць слайд-шоу:</string>
+  <string name="pref_usemediastore_title">Выкарыстоўваць MediaStore пастаўшчык.</string>
+  <string name="pref_usemediastore_dlg">Паказаць выявы з Android Індэкс падключаных прылад захоўвання:</string>
+  <string name="pref_directoryselector_title">Шлях да каталога.</string>
+  <string name="pref_directoryselector_dlg">Каталог:</string>
+  <string name="pref_recursedirectory_title">Перайсці ў паддырэкторыі.</string>
+  <string name="pref_recursedirectory_dlg">Уключыць выявы з усіх падкаталогаў:</string>
+  <string name="pref_shuffle_title">Случайны парадак.</string>
+  <string name="pref_shuffle_dlg">Случайным чынам перамяшайце парадак выяў:</string>
+  <string name="toast_storage_permission_denied">Патрабуецца дазвол на захоўванне</string>
+</resources>

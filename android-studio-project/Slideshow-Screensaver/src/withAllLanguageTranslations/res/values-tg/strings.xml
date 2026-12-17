@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Слайдшоу-скринсейвер</string>
+  <string name="image_content_description">Акс</string>
+  <string name="pref_value_enabled">Фаъол карда шудааст</string>
+  <string name="pref_value_disabled">Маъюб</string>
+  <string name="pref_settings_title">Танзимоти слайдшоу</string>
+  <string name="pref_imageduration_title">Мӯҳлати тасвир.</string>
+  <string name="pref_imageduration_dlg">Мӯҳлати вақт (дар миллисекундҳо) намоиш додани ҳар як тасвир:</string>
+  <string name="pref_wakeupafterduration_title">Пас аз гузашти муддат бедор шав.</string>
+  <string name="pref_wakeupafterduration_dlg">Мӯҳлати ҳадди аксар (дар дақиқаҳо) Намоиши слайдшоу:</string>
+  <string name="pref_usemediastore_title">Истифода баред MediaStore таъминкунанда.</string>
+  <string name="pref_usemediastore_dlg">Аксҳоро аз ... нишон диҳед Android Феҳристи дастгоҳҳои нигаҳдории пайвастшуда:</string>
+  <string name="pref_directoryselector_title">Роҳи директория.</string>
+  <string name="pref_directoryselector_dlg">Рӯйхат:</string>
+  <string name="pref_recursedirectory_title">Баргаштан ба зерпапкаҳо.</string>
+  <string name="pref_recursedirectory_dlg">Аксҳоро аз ҳамаи зерпапкаҳо дохил кунед:</string>
+  <string name="pref_shuffle_title">Тартиби тасодуфӣ.</string>
+  <string name="pref_shuffle_dlg">Тасодуфан тартиби тасвирҳоро омехта кунед:</string>
+  <string name="toast_storage_permission_denied">Иҷозати нигоҳдорӣ талаб карда мешавад</string>
+</resources>

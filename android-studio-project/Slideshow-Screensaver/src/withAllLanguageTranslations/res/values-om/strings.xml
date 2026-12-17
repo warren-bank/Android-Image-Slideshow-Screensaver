@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Ittisa-iskuulii Suuraawwanii</string>
+  <string name="image_content_description">Suuraa</string>
+  <string name="pref_value_enabled">Dandeessifame</string>
+  <string name="pref_value_disabled">Qaama miidhame</string>
+  <string name="pref_settings_title">Qindaa\'ina agarsiisa suuraa</string>
+  <string name="pref_imageduration_title">Turtii suuraa.</string>
+  <string name="pref_imageduration_dlg">Yeroo turuu (Miliisekoondii keessatti) Suuraa tokkoon tokkoon agarsiisuuf:</string>
+  <string name="pref_wakeupafterduration_title">Erga yeroon darbee booda dammaqaa.</string>
+  <string name="pref_wakeupafterduration_dlg">Yeroo daangaa olaanaa (daqiiqaa muraasa keessatti) Agarsiisa suuraa agarsiisi:</string>
+  <string name="pref_usemediastore_title">Fayyadami MediaStore Dhiheessaa.</string>
+  <string name="pref_usemediastore_dlg">Suuraawwan irraa agarsiisi Android Tarree meeshaalee kuusaa maxxanfamanii:</string>
+  <string name="pref_directoryselector_title">Daandii galmee.</string>
+  <string name="pref_directoryselector_dlg">Galmee:</string>
+  <string name="pref_recursedirectory_title">Galmawwan gadiitti deebi\'i.</string>
+  <string name="pref_recursedirectory_dlg">Galmeewwan jalatti argaman hunda irraa suuraawwan dabal:</string>
+  <string name="pref_shuffle_title">Tartiiba tasaa.</string>
+  <string name="pref_shuffle_dlg">Tartiiba suuraawwanii akka tasaa wal-jallisi:</string>
+  <string name="toast_storage_permission_denied">Eeyyama kuusaa ni barbaachisa</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Isilondolozi-skrini somboniso wezilayidi</string>
+  <string name="image_content_description">Ifoto</string>
+  <string name="pref_value_enabled">Yenziwe isebenze</string>
+  <string name="pref_value_disabled">Abakhubazekileyo</string>
+  <string name="pref_settings_title">Iisetingi zesilayidishowu</string>
+  <string name="pref_imageduration_title">Ubude bexesha lomfanekiso.</string>
+  <string name="pref_imageduration_dlg">Ubude bexesha (ngemilisecondi) Ukubonisa umfanekiso ngamnye:</string>
+  <string name="pref_wakeupafterduration_title">Vuka emva kwexesha elithile.</string>
+  <string name="pref_wakeupafterduration_dlg">Ixesha eliphezulu elivumelekileyo (ngemizuzu) Ukubonisa isilayidishowu:</string>
+  <string name="pref_usemediastore_title">Sebenzisa MediaStore Umboneleli.</string>
+  <string name="pref_usemediastore_dlg">Bonisa imifanekiso evela kwi Android Uluhlu lwezixhobo zokugcina ezidityisiweyo:</string>
+  <string name="pref_directoryselector_title">Indlela yefolda.</string>
+  <string name="pref_directoryselector_dlg">Uluhlu:</string>
+  <string name="pref_recursedirectory_title">Ungene kwiifolda ezingaphantsi.</string>
+  <string name="pref_recursedirectory_dlg">Bandakanya imifanekiso kuzo zonke iifolda ezingaphantsi:</string>
+  <string name="pref_shuffle_title">Ukulandelelana okungacwangciswanga.</string>
+  <string name="pref_shuffle_dlg">Xuba ngokungalandelelani ulandelelwano lwemifanekiso.:</string>
+  <string name="toast_storage_permission_denied">Kufuneka imvume yokugcina</string>
+</resources>

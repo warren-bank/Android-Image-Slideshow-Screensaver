@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Slideshow Screensaver</string>
+  <string name="app_name">Salvaschermo con presentazione di diapositive</string>
   <string name="image_content_description">Foto</string>
   <string name="pref_value_enabled">Abilitato</string>
-  <string name="pref_value_disabled">Disabilitato</string>
-  <string name="pref_settings_title">Impostazioni slideshow</string>
-  <string name="pref_imageduration_title">Tempo Durata (ms).</string>
-  <string name="pref_imageduration_dlg">Inserire la durata del tempo (ms) per visualizzare le immagini:</string>
-  <string name="pref_usemediastore_title">Uso MediaStore provider.</string>
-  <string name="pref_usemediastore_dlg">Mostra immagini dalla Android indice dei dispositivi di archiviazione collegati:</string>
-  <string name="pref_directoryselector_title">Percorso di directory.</string>
-  <string name="pref_directoryselector_dlg">Directory:</string>
-  <string name="pref_recursedirectory_title">Ricordiamo nelle sottodirectory.</string>
-  <string name="pref_recursedirectory_dlg">Includere immagini da tutte le sottodirectory:</string>
+  <string name="pref_value_disabled">Disabile</string>
+  <string name="pref_settings_title">Impostazioni della presentazione</string>
+  <string name="pref_imageduration_title">Durata dell\'immagine.</string>
+  <string name="pref_imageduration_dlg">Durata (in millisecondi) per visualizzare ogni immagine:</string>
+  <string name="pref_wakeupafterduration_title">Svegliarsi dopo un certo periodo di tempo.</string>
+  <string name="pref_wakeupafterduration_dlg">Durata massima (in pochi minuti) per visualizzare la presentazione:</string>
+  <string name="pref_usemediastore_title">Utilizzo MediaStore fornitore.</string>
+  <string name="pref_usemediastore_dlg">Mostra le immagini da Android elenco dei dispositivi di archiviazione collegati:</string>
+  <string name="pref_directoryselector_title">Percorso della directory.</string>
+  <string name="pref_directoryselector_dlg">Elenco:</string>
+  <string name="pref_recursedirectory_title">Ricorrere nelle sottodirectory.</string>
+  <string name="pref_recursedirectory_dlg">Includi le immagini presenti in tutte le sottodirectory:</string>
   <string name="pref_shuffle_title">Ordine casuale.</string>
-  <string name="pref_shuffle_dlg">Shuffle casualmente l\'ordine delle immagini:</string>
-  <string name="toast_storage_permission_denied">È richiesto il permesso di archiviazione</string>
+  <string name="pref_shuffle_dlg">Mescola in modo casuale l\'ordine delle immagini:</string>
+  <string name="toast_storage_permission_denied">È richiesta l\'autorizzazione all\'accesso alla memoria</string>
 </resources>

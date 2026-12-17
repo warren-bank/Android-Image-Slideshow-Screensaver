@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Sireletsi-sekerine sa pontsho ya di-slide</string>
+  <string name="image_content_description">Senepe</string>
+  <string name="pref_value_enabled">Go kgonagala</string>
+  <string name="pref_value_disabled">Ba nang le bogole</string>
+  <string name="pref_settings_title">Ditlhophiso tsa pontsho ya ditshwantsho</string>
+  <string name="pref_imageduration_title">Lobaka lwa setshwantsho.</string>
+  <string name="pref_imageduration_dlg">Boleele jwa nako (ka dimilisekonto) go bontsha setshwantsho sengwe le sengwe:</string>
+  <string name="pref_wakeupafterduration_title">Tsoga morago ga lobaka.</string>
+  <string name="pref_wakeupafterduration_dlg">Lobaka lo lo kwa godimo (ka metsotso) Go bontsha dipontsho tsa dinepe:</string>
+  <string name="pref_usemediastore_title">Dirisa MediaStore Monei.</string>
+  <string name="pref_usemediastore_dlg">Bontsha ditshwantsho go tswa mo Android lenaneo la didirisiwa tsa polokelo tse di gokeletsweng:</string>
+  <string name="pref_directoryselector_title">Tsela ya lenaneo.</string>
+  <string name="pref_directoryselector_dlg">Lenaneo:</string>
+  <string name="pref_recursedirectory_title">Boela mo ditlhogong tse di kwa tlase.</string>
+  <string name="pref_recursedirectory_dlg">Kakaretša ditshwantsho go tswa mo di-subdirectory tsotlhe:</string>
+  <string name="pref_shuffle_title">Tatelano e e sa tlhaolweng.</string>
+  <string name="pref_shuffle_dlg">Tlhakatlhakanya ka go itlhophisa tatelano ya ditshwantsho:</string>
+  <string name="toast_storage_permission_denied">Go tlhokega tetla ya polokelo.</string>
+</resources>

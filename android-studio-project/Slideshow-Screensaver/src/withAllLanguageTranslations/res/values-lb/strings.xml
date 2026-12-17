@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Dia-Show-Bildschiermspiller</string>
+  <string name="image_content_description">Foto</string>
+  <string name="pref_value_enabled">Aktivéiert</string>
+  <string name="pref_value_disabled">Behënnert</string>
+  <string name="pref_settings_title">Astellungen fir d\'Diapositivshow</string>
+  <string name="pref_imageduration_title">Bilddauer.</string>
+  <string name="pref_imageduration_dlg">Zäitdauer (an Millisekonnen) fir all Bild unzeweisen:</string>
+  <string name="pref_wakeupafterduration_title">Nom Oflaaf vun der Dauer erwächen.</string>
+  <string name="pref_wakeupafterduration_dlg">Maximal Zäitdauer (an e puer Minutten) Fir d\'Diapositivshow unzeweisen:</string>
+  <string name="pref_usemediastore_title">Benotzen MediaStore Ubidder.</string>
+  <string name="pref_usemediastore_dlg">Wise d\'Biller vum Android Index vun ugeschlossene Späichergeräter:</string>
+  <string name="pref_directoryselector_title">Verzeechnes-Wee.</string>
+  <string name="pref_directoryselector_dlg">Verzeechnes:</string>
+  <string name="pref_recursedirectory_title">Zréck an Ënnerverzeechnisser.</string>
+  <string name="pref_recursedirectory_dlg">Bildern aus allen Ënnerverzeechnisser derbäisetzen:</string>
+  <string name="pref_shuffle_title">Zoufälleg Uerdnung.</string>
+  <string name="pref_shuffle_dlg">Ordnung vun de Biller zoufälleg vermëschen:</string>
+  <string name="toast_storage_permission_denied">Eng Späichererlaabnis ass erfuerderlech.</string>
+</resources>

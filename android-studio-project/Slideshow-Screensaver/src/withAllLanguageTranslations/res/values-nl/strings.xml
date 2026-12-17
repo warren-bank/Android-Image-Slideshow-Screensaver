@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Diapresentatie screensaver</string>
+  <string name="app_name">Diavoorstelling-screensaver</string>
   <string name="image_content_description">Foto</string>
   <string name="pref_value_enabled">Ingeschakeld</string>
-  <string name="pref_value_disabled">Uitgeschakeld</string>
-  <string name="pref_settings_title">Diapresent</string>
-  <string name="pref_imageduration_title">Duur van tijd (ms).</string>
-  <string name="pref_imageduration_dlg">Geef de tijdsduur op (ms) om afbeeldingen te tonen:</string>
-  <string name="pref_usemediastore_title">Gebruik MediaStore provider.</string>
-  <string name="pref_usemediastore_dlg">Afbeeldingen van de Android Index van aangesloten opslagapparaten:</string>
-  <string name="pref_directoryselector_title">Directorypad.</string>
-  <string name="pref_directoryselector_dlg">Adresboek:</string>
-  <string name="pref_recursedirectory_title">Recursief in subdirectory\'s.</string>
-  <string name="pref_recursedirectory_dlg">Afbeeldingen uit alle subdirectory\'s opnemen:</string>
+  <string name="pref_value_disabled">Gehandicapt</string>
+  <string name="pref_settings_title">Instellingen voor diavoorstelling</string>
+  <string name="pref_imageduration_title">Duur van de afbeelding.</string>
+  <string name="pref_imageduration_dlg">Duur (in milliseconden) om elke afbeelding weer te geven:</string>
+  <string name="pref_wakeupafterduration_title">Wakker worden na een bepaalde tijd.</string>
+  <string name="pref_wakeupafterduration_dlg">Maximale duur (in minuten) om de diavoorstelling weer te geven:</string>
+  <string name="pref_usemediastore_title">Gebruik MediaStore aanbieder.</string>
+  <string name="pref_usemediastore_dlg">Afbeeldingen weergeven uit de Android overzicht van aangesloten opslagapparaten:</string>
+  <string name="pref_directoryselector_title">Pad naar de map.</string>
+  <string name="pref_directoryselector_dlg">Overzicht:</string>
+  <string name="pref_recursedirectory_title">Recursief door submappen gaan.</string>
+  <string name="pref_recursedirectory_dlg">Voeg afbeeldingen uit alle submappen toe:</string>
   <string name="pref_shuffle_title">Willekeurige volgorde.</string>
-  <string name="pref_shuffle_dlg">De volgorde van de afbeeldingen willekeurig schudden:</string>
-  <string name="toast_storage_permission_denied">Opslagmachtiging is vereist</string>
+  <string name="pref_shuffle_dlg">De volgorde van de afbeeldingen willekeurig door elkaar husselen:</string>
+  <string name="toast_storage_permission_denied">Er is opslagtoestemming vereist</string>
 </resources>

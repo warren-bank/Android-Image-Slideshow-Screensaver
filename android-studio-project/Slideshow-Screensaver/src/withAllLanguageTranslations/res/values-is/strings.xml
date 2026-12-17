@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Myndasýningarskjáverndari</string>
+  <string name="image_content_description">Mynd</string>
+  <string name="pref_value_enabled">Virkt</string>
+  <string name="pref_value_disabled">Hömlusamur</string>
+  <string name="pref_settings_title">Stillingar glærukynningar</string>
+  <string name="pref_imageduration_title">Lengd myndar.</string>
+  <string name="pref_imageduration_dlg">Tímalengd (í millisekúndum) að birta hverja mynd:</string>
+  <string name="pref_wakeupafterduration_title">Vakna eftir tímalengd.</string>
+  <string name="pref_wakeupafterduration_dlg">Hámarks tímalengd (á mínútum) að birta glærusýningu:</string>
+  <string name="pref_usemediastore_title">Notaðu MediaStore veitandi.</string>
+  <string name="pref_usemediastore_dlg">Sýna myndir úr Android Yfirlit yfir tengd geymslutæki:</string>
+  <string name="pref_directoryselector_title">Skráarleið.</string>
+  <string name="pref_directoryselector_dlg">Skjalasafn:</string>
+  <string name="pref_recursedirectory_title">Fara inn í undirmappur.</string>
+  <string name="pref_recursedirectory_dlg">Bættu við myndum úr öllum undirdirslum:</string>
+  <string name="pref_shuffle_title">Handahófskennd röð.</string>
+  <string name="pref_shuffle_dlg">Röðuðu myndunum til handahófskenndrar.:</string>
+  <string name="toast_storage_permission_denied">Geymsluleyfi er krafist</string>
+</resources>

@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Скрийнсейвър на слайдшоу</string>
-  <string name="image_content_description">Снимка:</string>
-  <string name="pref_value_enabled">Включено е</string>
-  <string name="pref_value_disabled">Деактивирано</string>
-  <string name="pref_settings_title">Настройки на слайдшоу</string>
-  <string name="pref_imageduration_title">Продължителност: (ms).</string>
-  <string name="pref_imageduration_dlg">Въведете продължителност на времето (ms) за показване на изображения:</string>
-  <string name="pref_usemediastore_title">Употреба: MediaStore доставчик на услуги.</string>
-  <string name="pref_usemediastore_dlg">Показване на изображения от Android индекс на прикрепени устройства за съхранение:</string>
-  <string name="pref_directoryselector_title">Пътека на директория.</string>
-  <string name="pref_directoryselector_dlg">Директория::</string>
-  <string name="pref_recursedirectory_title">Рекурсиране в поддиректории.</string>
-  <string name="pref_recursedirectory_dlg">Включване на изображения от всички поддиректории:</string>
-  <string name="pref_shuffle_title">Случаен ред:.</string>
-  <string name="pref_shuffle_dlg">Произволно разбъркване на реда на изображенията:</string>
-  <string name="toast_storage_permission_denied">Изисква се разрешение за съхранение</string>
+  <string name="app_name">Слайдшоу като екранна заставка</string>
+  <string name="image_content_description">Снимка</string>
+  <string name="pref_value_enabled">Активирано</string>
+  <string name="pref_value_disabled">С увреждания</string>
+  <string name="pref_settings_title">Настройки на слайдшоуто</string>
+  <string name="pref_imageduration_title">Продължителност на изображението.</string>
+  <string name="pref_imageduration_dlg">Продължителност (в милисекунди) за да се покаже всяка снимка:</string>
+  <string name="pref_wakeupafterduration_title">Събуждане след изтичане на времето.</string>
+  <string name="pref_wakeupafterduration_dlg">Максимална продължителност (в минути) за да се покаже слайдшоу:</string>
+  <string name="pref_usemediastore_title">Използване MediaStore доставчик.</string>
+  <string name="pref_usemediastore_dlg">Покажи изображения от Android списък на свързаните устройства за съхранение:</string>
+  <string name="pref_directoryselector_title">Път към директорията.</string>
+  <string name="pref_directoryselector_dlg">Указател:</string>
+  <string name="pref_recursedirectory_title">Да се извърши рекурсивно претърсване в поддиректориите.</string>
+  <string name="pref_recursedirectory_dlg">Включи изображенията от всички поддиректории:</string>
+  <string name="pref_shuffle_title">Случаен ред.</string>
+  <string name="pref_shuffle_dlg">Разбъркайте произволно реда на изображенията:</string>
+  <string name="toast_storage_permission_denied">Необходимо е разрешение за съхранение</string>
 </resources>

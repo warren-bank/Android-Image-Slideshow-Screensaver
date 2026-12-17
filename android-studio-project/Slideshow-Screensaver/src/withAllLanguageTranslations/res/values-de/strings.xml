@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Slideshow Screensaver</string>
+  <string name="app_name">Bildershow-Bildschirmschoner</string>
   <string name="image_content_description">Foto</string>
   <string name="pref_value_enabled">Aktiviert</string>
-  <string name="pref_value_disabled">Inaktiviert</string>
-  <string name="pref_settings_title">Slideshow-Einstellungen</string>
-  <string name="pref_imageduration_title">Zeitdauer (ms).</string>
-  <string name="pref_imageduration_dlg">Zeitdauer eingeben (ms) zum Anzeigen von Bildern:</string>
-  <string name="pref_usemediastore_title">Verwendung MediaStore Provider.</string>
-  <string name="pref_usemediastore_dlg">Bilder aus dem anzeigen Android Index der angeschlossenen Speichereinheiten:</string>
+  <string name="pref_value_disabled">Deaktiviert</string>
+  <string name="pref_settings_title">Einstellungen für die Diashow</string>
+  <string name="pref_imageduration_title">Bilddauer.</string>
+  <string name="pref_imageduration_dlg">Dauer (in Millisekunden) um jedes Bild anzuzeigen:</string>
+  <string name="pref_wakeupafterduration_title">Nach Ablauf der Dauer aufwachen.</string>
+  <string name="pref_wakeupafterduration_dlg">Maximale Dauer (in Minuten) um die Diashow anzuzeigen:</string>
+  <string name="pref_usemediastore_title">Verwendung MediaStore Anbieter.</string>
+  <string name="pref_usemediastore_dlg">Bilder aus dem Android Verzeichnis der angeschlossenen Speichergeräte:</string>
   <string name="pref_directoryselector_title">Verzeichnispfad.</string>
   <string name="pref_directoryselector_dlg">Verzeichnis:</string>
-  <string name="pref_recursedirectory_title">In Unterverzeichnissen rekursiv.</string>
-  <string name="pref_recursedirectory_dlg">Bilder aus allen Unterverzeichnissen einschließen:</string>
+  <string name="pref_recursedirectory_title">In Unterverzeichnisse rekursiv durchsuchen.</string>
+  <string name="pref_recursedirectory_dlg">Bilder aus allen Unterverzeichnissen einbeziehen:</string>
   <string name="pref_shuffle_title">Zufällige Reihenfolge.</string>
-  <string name="pref_shuffle_dlg">Sortieren der Reihenfolge der Bilder nach dem Zufallsprinzip:</string>
-  <string name="toast_storage_permission_denied">Speicherberechtigung ist erforderlich</string>
+  <string name="pref_shuffle_dlg">Die Reihenfolge der Bilder zufällig mischen:</string>
+  <string name="toast_storage_permission_denied">Es ist eine Speicherberechtigung erforderlich</string>
 </resources>

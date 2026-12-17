@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Slideshow Screenaver</string>
+  <string name="app_name">Salvagwardja tal-preżentazzjoni ta\' slajds</string>
   <string name="image_content_description">Ritratt</string>
-  <string name="pref_value_enabled">Permess</string>
-  <string name="pref_value_disabled">Diżabbli</string>
-  <string name="pref_settings_title">Settings tal-Wirja</string>
-  <string name="pref_imageduration_title">Ħin Tul (ms).</string>
-  <string name="pref_imageduration_dlg">Daħħal it-tul taż-żmien (ms) biex juru immaġini:</string>
-  <string name="pref_usemediastore_title">Użu MediaStore fornitur.</string>
-  <string name="pref_usemediastore_dlg">Uri immaġini mill- Android indiċi ta \'apparat ta\' ħżin:</string>
-  <string name="pref_directoryselector_title">Triq direttorju.</string>
+  <string name="pref_value_enabled">Attivat</string>
+  <string name="pref_value_disabled">Persuna b\'diżabilità</string>
+  <string name="pref_settings_title">Is-settings tas-slideshow</string>
+  <string name="pref_imageduration_title">It-tul tal-immaġni.</string>
+  <string name="pref_imageduration_dlg">It-tul taż-żmien (f\'millisekondi) biex turi kull immaġni:</string>
+  <string name="pref_wakeupafterduration_title">Qam wara d-durata.</string>
+  <string name="pref_wakeupafterduration_dlg">It-tul massimu taż-żmien (fi ftit minuti) Biex turi s-slideshow:</string>
+  <string name="pref_usemediastore_title">Uża MediaStore fornitur.</string>
+  <string name="pref_usemediastore_dlg">Uri l-immaġini mill- Android indċi ta\' apparati ta\' ħażna mehmuża:</string>
+  <string name="pref_directoryselector_title">Triq tad-direttorju.</string>
   <string name="pref_directoryselector_dlg">Direttorju:</string>
-  <string name="pref_recursedirectory_title">Recurse fis subdirettorji.</string>
-  <string name="pref_recursedirectory_dlg">Inkludi immaġini minn subdirettorji kollha:</string>
+  <string name="pref_recursedirectory_title">Irrikorri għal sottodirettorji.</string>
+  <string name="pref_recursedirectory_dlg">Inkludi immaġini minn kull sottodirettorju:</string>
   <string name="pref_shuffle_title">Ordni każwali.</string>
-  <string name="pref_shuffle_dlg">Bl-addoċċ shuffle l-ordni ta \' immaġini:</string>
-  <string name="toast_storage_permission_denied">Permess ta \' ħażna huwa meħtieġ</string>
+  <string name="pref_shuffle_dlg">Ħawwad b\'mod każwali l-ordni tal-immaġini:</string>
+  <string name="toast_storage_permission_denied">Permess ta\' ħażna huwa meħtieġ</string>
 </resources>

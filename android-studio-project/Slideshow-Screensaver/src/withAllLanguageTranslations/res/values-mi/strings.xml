@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Whakaora mata whakaaturanga whakaata</string>
+  <string name="image_content_description">Whakaahua</string>
+  <string name="pref_value_enabled">Kua whakahohea</string>
+  <string name="pref_value_disabled">Hē</string>
+  <string name="pref_settings_title">Tautuhinga whakaaturanga whakaata</string>
+  <string name="pref_imageduration_title">Te roa o te whakaahua.</string>
+  <string name="pref_imageduration_dlg">Te roa o te wā (i roto i ngā milihēkona) kia whakaatuhia ia whakaahua:</string>
+  <string name="pref_wakeupafterduration_title">Whakaohohia i muri i te roa.</string>
+  <string name="pref_wakeupafterduration_dlg">Te roa wā nui rawa (i roto i ngā meneti) hei whakaatu i te whakaaturanga whakaata:</string>
+  <string name="pref_usemediastore_title">Whakamahia MediaStore kaiwhakarato.</string>
+  <string name="pref_usemediastore_dlg">Whakaaturia ngā whakaahua mai i te Android Rārangi o ngā pūrere rokiroki kua honoa:</string>
+  <string name="pref_directoryselector_title">Te ara o te kōpaki.</string>
+  <string name="pref_directoryselector_dlg">Rārangi:</string>
+  <string name="pref_recursedirectory_title">Huri ki ngā kōpaki āpiti.</string>
+  <string name="pref_recursedirectory_dlg">Tāpiri i ngā whakaahua mai i ngā kōpaki āpiti katoa:</string>
+  <string name="pref_shuffle_title">Rārangi tūpono.</string>
+  <string name="pref_shuffle_dlg">Whakarōpūhia ngā whakaahua kia tūturu kore ai te raupapa:</string>
+  <string name="toast_storage_permission_denied">Me whakaaetia te rokiroki</string>
+</resources>

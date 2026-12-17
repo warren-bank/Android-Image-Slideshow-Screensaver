@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Penyelamat Skrin Slideshow</string>
+  <string name="app_name">Pelindung Skrin Tayangan Slid</string>
   <string name="image_content_description">Foto</string>
-  <string name="pref_value_enabled">Dibenarkan</string>
-  <string name="pref_value_disabled">Dinyahaktifkan</string>
-  <string name="pref_settings_title">Tetapan Nyahpapar Semula</string>
-  <string name="pref_imageduration_title">Tempoh Masa (ms).</string>
-  <string name="pref_imageduration_dlg">Masukkan tempoh masa (ms) untuk paparkan imej:</string>
-  <string name="pref_usemediastore_title">Guna MediaStore penyedia.</string>
-  <string name="pref_usemediastore_dlg">Papar imej dari Android indeks bagi peranti storan dilampir:</string>
+  <string name="pref_value_enabled">Diaktifkan</string>
+  <string name="pref_value_disabled">Kurang upaya</string>
+  <string name="pref_settings_title">Tetapan Tayangan Slid</string>
+  <string name="pref_imageduration_title">Tempoh imej.</string>
+  <string name="pref_imageduration_dlg">Tempoh masa (dalam milisaat) untuk memaparkan setiap imej:</string>
+  <string name="pref_wakeupafterduration_title">Bangun selepas tempoh.</string>
+  <string name="pref_wakeupafterduration_dlg">Tempoh masa maksimum (dalam beberapa minit) untuk memaparkan tayangan slaid:</string>
+  <string name="pref_usemediastore_title">Gunakan MediaStore penyedia.</string>
+  <string name="pref_usemediastore_dlg">Tunjukkan imej daripada Android Indeks peranti storan yang dilampirkan:</string>
   <string name="pref_directoryselector_title">Laluan direktori.</string>
   <string name="pref_directoryselector_dlg">Direktori:</string>
-  <string name="pref_recursedirectory_title">Kutukan semula ke dalam subdirektori.</string>
-  <string name="pref_recursedirectory_dlg">Sertakan imej dari semua subdirektori:</string>
-  <string name="pref_shuffle_title">Tertib rawak.</string>
-  <string name="pref_shuffle_dlg">Racok secara rawak tertib imej imej:</string>
-  <string name="toast_storage_permission_denied">Keizinan storan diperlukan</string>
+  <string name="pref_recursedirectory_title">Memasuki subdirektori.</string>
+  <string name="pref_recursedirectory_dlg">Sertakan imej daripada semua subdirektori:</string>
+  <string name="pref_shuffle_title">Susunan rawak.</string>
+  <string name="pref_shuffle_dlg">Acak susunan imej secara rawak:</string>
+  <string name="toast_storage_permission_denied">Kebenaran penyimpanan diperlukan</string>
 </resources>

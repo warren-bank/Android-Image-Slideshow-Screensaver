@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="app_name">Слајдшоу чувар екрана</string>
-  <string name="image_content_description">Фотографија</string>
+  <string name="image_content_description">Фото</string>
   <string name="pref_value_enabled">Омогућено</string>
-  <string name="pref_value_disabled">Онемогућено</string>
-  <string name="pref_settings_title">Поставке слајдеуа</string>
-  <string name="pref_imageduration_title">Трајање времена (ms).</string>
-  <string name="pref_imageduration_dlg">Унесите време трајања (ms) да бисте приказали слике:</string>
+  <string name="pref_value_disabled">Онеспособљен</string>
+  <string name="pref_settings_title">Подешавања слајдшоуа</string>
+  <string name="pref_imageduration_title">Трајање слике.</string>
+  <string name="pref_imageduration_dlg">Временска дужина (у милисекундама) да прикаже сваку слику:</string>
+  <string name="pref_wakeupafterduration_title">Пробуди се након трајања.</string>
+  <string name="pref_wakeupafterduration_dlg">Максимално трајање (за неколико минута) прикажи слајдшоу:</string>
   <string name="pref_usemediastore_title">Користи MediaStore провајдер.</string>
-  <string name="pref_usemediastore_dlg">Прикажи слике из Android индекс приложена уређаја за складиштење:</string>
-  <string name="pref_directoryselector_title">Путања директоријума.</string>
+  <string name="pref_usemediastore_dlg">Прикажи слике из Android индекс прикључених уређаја за складиштење:</string>
+  <string name="pref_directoryselector_title">Стаза до директоријума.</string>
   <string name="pref_directoryselector_dlg">Директоријум:</string>
-  <string name="pref_recursedirectory_title">Рекурзија у поддиректоријуме.</string>
-  <string name="pref_recursedirectory_dlg">Обухвати слике из свих поддиректоријума:</string>
-  <string name="pref_shuffle_title">Насумично наређење.</string>
-  <string name="pref_shuffle_dlg">Насумично измешању редослед слика:</string>
+  <string name="pref_recursedirectory_title">Улазак у поддиректоријуме.</string>
+  <string name="pref_recursedirectory_dlg">Укључите слике из свих поддиректоријума:</string>
+  <string name="pref_shuffle_title">Случајан редослед.</string>
+  <string name="pref_shuffle_dlg">Случајно измешајте редослед слика:</string>
   <string name="toast_storage_permission_denied">Потребна је дозвола за складиштење</string>
 </resources>

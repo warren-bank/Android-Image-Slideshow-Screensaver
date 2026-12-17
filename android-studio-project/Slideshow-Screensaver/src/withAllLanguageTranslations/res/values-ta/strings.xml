@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Slideshow Screensaver</string>
+  <string name="app_name">ஸ்லைடுஷோ திரைகாப்பாளர்</string>
   <string name="image_content_description">புகைப்படம்</string>
   <string name="pref_value_enabled">செயல்படுத்தப்பட்டது</string>
-  <string name="pref_value_disabled">முடக்கப்பட்டதுName</string>
-  <string name="pref_settings_title">Slideshow அமைப்புகள்</string>
-  <string name="pref_imageduration_title">நேர கால அளவு (ms).</string>
-  <string name="pref_imageduration_dlg">நேர கால அளவை உள்ளிடு (ms) பிம்பங்களை காட்ட:</string>
-  <string name="pref_usemediastore_title">பயன்படுத்து MediaStore வழங்குபவர்.</string>
-  <string name="pref_usemediastore_dlg">படங்களை காட்டு Android இணைக்கப்பட்ட சேமிப்பு சாதனங்களின் அட்டவணை:</string>
-  <string name="pref_directoryselector_title">அடைவு பாதை.</string>
-  <string name="pref_directoryselector_dlg">அடைவு:</string>
-  <string name="pref_recursedirectory_title">துணை அடைவுகளுக்குச் செருகு.</string>
-  <string name="pref_recursedirectory_dlg">எல்லா துணை அடைவிலிருந்து பிம்பங்களை சேர்:</string>
-  <string name="pref_shuffle_title">குறிப்பில்லா ஆணை.</string>
-  <string name="pref_shuffle_dlg">படிமங்களின் வரிசையை குறிப்பிடுக:</string>
-  <string name="toast_storage_permission_denied">சேமிப்பு அனுமதி தேவைப்படுகிறது</string>
+  <string name="pref_value_disabled">முடக்கப்பட்டது</string>
+  <string name="pref_settings_title">சறுக்குக்காட்சி அமைப்புகள்</string>
+  <string name="pref_imageduration_title">படத்தின் காலம்.</string>
+  <string name="pref_imageduration_dlg">கால அளவு (மில்லிவினாடிகளில்) ஒவ்வொரு படத்தையும் காட்ட:</string>
+  <string name="pref_wakeupafterduration_title">காலத்திற்குப் பிறகு எழுந்திரு.</string>
+  <string name="pref_wakeupafterduration_dlg">அதிகபட்ச கால அளவு (நிமிடங்களில்) ஸ்லைடுஷோவைக் காண்பிக்க:</string>
+  <string name="pref_usemediastore_title">பயன்படுத்தவும் MediaStore வழங்குநர்.</string>
+  <string name="pref_usemediastore_dlg">இலிருந்து படங்களைக் காட்டு Android இணைக்கப்பட்ட சேமிப்புச் சாதனங்களின் பட்டியல்:</string>
+  <string name="pref_directoryselector_title">இலக்கணப் பாதை.</string>
+  <string name="pref_directoryselector_dlg">பதிவேடு:</string>
+  <string name="pref_recursedirectory_title">துணை கோப்பகங்களுக்குள் மீண்டும் நுழைக.</string>
+  <string name="pref_recursedirectory_dlg">அனைத்து துணை கோப்புறைகளிலிருந்தும் படங்களைச் சேர்க்கவும்:</string>
+  <string name="pref_shuffle_title">தற்செயல் வரிசை.</string>
+  <string name="pref_shuffle_dlg">படங்களின் வரிசையைத் தற்செயலாகக் கலக்கவும்:</string>
+  <string name="toast_storage_permission_denied">சேமிப்பு அனுமதி தேவை</string>
 </resources>

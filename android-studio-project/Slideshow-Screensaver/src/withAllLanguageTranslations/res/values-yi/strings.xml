@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">סליידשאָו סקרינסאַווער</string>
+  <string name="image_content_description">פֿאָטאָ</string>
+  <string name="pref_value_enabled">אַקטיווירט</string>
+  <string name="pref_value_disabled">אינהאַביליטירט</string>
+  <string name="pref_settings_title">סליידשאָו־איינשטעלונגען</string>
+  <string name="pref_imageduration_title">בילד־דויער.</string>
+  <string name="pref_imageduration_dlg">צײַט־דויער (אין מיליסעקונדעס) צו ווײַזן יעדע בילד:</string>
+  <string name="pref_wakeupafterduration_title">אויפֿוועקן נאָך דער דויער.</string>
+  <string name="pref_wakeupafterduration_dlg">מאַקסימאַלע צײַט־דויער (אין מינוטן) ווײַזן סליידשאָו:</string>
+  <string name="pref_usemediastore_title">ניצן MediaStore צושטעלער.</string>
+  <string name="pref_usemediastore_dlg">ווײַז בילדער פֿון דעם Android אינדעקס פֿון צוגעבונדענע שפּײַכלער־מכשירים:</string>
+  <string name="pref_directoryselector_title">דירעקטאָריע־וועג.</string>
+  <string name="pref_directoryselector_dlg">דירעקטאָריע:</string>
+  <string name="pref_recursedirectory_title">צוריקגיין אין אונטערטעקעס.</string>
+  <string name="pref_recursedirectory_dlg">אַרײַננעמען בילדער פֿון אַלע אונטערטעקעס:</string>
+  <string name="pref_shuffle_title">צופֿעליקער סדר.</string>
+  <string name="pref_shuffle_dlg">פֿאַרוואָסלט צופֿעליק די סדר פֿון די בילדער:</string>
+  <string name="toast_storage_permission_denied">דערלויבעניש פֿאַר אָפּהיטונג איז נייטיק</string>
+</resources>

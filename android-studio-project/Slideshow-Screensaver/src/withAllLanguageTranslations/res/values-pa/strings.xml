@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">ਸਲਾਈਡਸ਼ੋ ਸਕ੍ਰੀਨਸੇਵਰ</string>
+  <string name="image_content_description">ਤਸਵੀਰ</string>
+  <string name="pref_value_enabled">ਸਮਰੱਥ</string>
+  <string name="pref_value_disabled">ਅਪਾਹਜ</string>
+  <string name="pref_settings_title">ਸਲਾਈਡਸ਼ੋ ਸੈਟਿੰਗਾਂ</string>
+  <string name="pref_imageduration_title">ਚਿੱਤਰ ਦੀ ਅਵਧੀ.</string>
+  <string name="pref_imageduration_dlg">ਸਮਾਂ ਦੀ ਮਿਆਦ (ਮਿਲੀਸਕਿੰਟਾਂ ਵਿੱਚ) ਹਰ ਇੱਕ ਤਸਵੀਰ ਨੂੰ ਦਿਖਾਉਣ ਲਈ:</string>
+  <string name="pref_wakeupafterduration_title">ਮਿਆਦ ਬਾਅਦ ਜਾਗੋ.</string>
+  <string name="pref_wakeupafterduration_dlg">ਵੱਧ ਤੋਂ ਵੱਧ ਸਮਾਂ ਅਵਧੀ (ਮਿੰਟਾਂ ਵਿੱਚ) ਸਲਾਈਡਸ਼ੋ ਦਿਖਾਓ:</string>
+  <string name="pref_usemediastore_title">ਵਰਤੋਂ MediaStore ਪ੍ਰਦਾਤਾ.</string>
+  <string name="pref_usemediastore_dlg">ਤੋਂ ਚਿੱਤਰ ਦਿਖਾਓ Android ਜੁੜੇ ਹੋਏ ਸਟੋਰੇਜ ਡਿਵਾਈਸਾਂ ਦੀ ਸੂਚੀ:</string>
+  <string name="pref_directoryselector_title">ਡਾਇਰੈਕਟਰੀ ਦਾ ਰਸਤਾ.</string>
+  <string name="pref_directoryselector_dlg">ਸੂਚੀ:</string>
+  <string name="pref_recursedirectory_title">ਉਪ-ਡਾਇਰੈਕਟਰੀਆਂ ਵਿੱਚ ਦਾਖਲ ਹੋਵੋ.</string>
+  <string name="pref_recursedirectory_dlg">ਸਾਰੀਆਂ ਉਪ-ਡਾਇਰੈਕਟਰੀਆਂ ਤੋਂ ਤਸਵੀਰਾਂ ਸ਼ਾਮਲ ਕਰੋ:</string>
+  <string name="pref_shuffle_title">ਬੇਤਰਤੀਬ ਕ੍ਰਮ.</string>
+  <string name="pref_shuffle_dlg">ਤਸਵੀਰਾਂ ਦੇ ਕ੍ਰਮ ਨੂੰ ਬੇਤਰਤੀਬੀ ਨਾਲ ਸ਼ਫਲ ਕਰੋ:</string>
+  <string name="toast_storage_permission_denied">ਸਟੋਰੇਜ ਦੀ ਆਗਿਆ ਲਾਜ਼ਮੀ ਹੈ</string>
+</resources>

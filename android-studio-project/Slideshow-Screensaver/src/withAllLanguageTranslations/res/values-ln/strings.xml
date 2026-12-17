@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Ekangeli ya écran ya diaporama</string>
+  <string name="image_content_description">Foto</string>
+  <string name="pref_value_enabled">Efungwami</string>
+  <string name="pref_value_disabled">Ekangami</string>
+  <string name="pref_settings_title">Bopɛngwisi ya diaporama</string>
+  <string name="pref_imageduration_title">Molayi ya elilingi.</string>
+  <string name="pref_imageduration_dlg">Eleko ya ntango (na milisegɔnde) Kolakisa elilingi mokomoko:</string>
+  <string name="pref_wakeupafterduration_title">Lamuka sima ya ntango.</string>
+  <string name="pref_wakeupafterduration_dlg">Eleko eleki molayi (na kati ya miniti) Kolakisa slideshow:</string>
+  <string name="pref_usemediastore_title">Salela MediaStore Mopesi.</string>
+  <string name="pref_usemediastore_dlg">Lakisa bililingi ya Android Liste ya ba aparɛyi ya kobomba oyo ekangami:</string>
+  <string name="pref_directoryselector_title">Nzela ya dossier.</string>
+  <string name="pref_directoryselector_dlg">Liste ya ba adresi:</string>
+  <string name="pref_recursedirectory_title">Kota na ba répertoires ya nse.</string>
+  <string name="pref_recursedirectory_dlg">Bakisa bilili uta na ba sous-dossiers nyonso:</string>
+  <string name="pref_shuffle_title">Molongo ya mbalakaka.</string>
+  <string name="pref_shuffle_dlg">Sanganisa molongo ya bilili na ndenge ya pamba.:</string>
+  <string name="toast_storage_permission_denied">Ndingisa ya kobomba esengeli</string>
+</resources>

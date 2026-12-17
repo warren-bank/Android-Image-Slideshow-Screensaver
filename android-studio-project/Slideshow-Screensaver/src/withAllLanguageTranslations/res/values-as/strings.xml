@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">স্লাইডশ্ব\' স্ক্ৰীণছেভাৰ</string>
+  <string name="image_content_description">ফটো</string>
+  <string name="pref_value_enabled">সক্ষম কৰা হৈছে</string>
+  <string name="pref_value_disabled">অক্ষম</string>
+  <string name="pref_settings_title">স্লাইডশ্ব\' ছেটিংছ</string>
+  <string name="pref_imageduration_title">ছবিৰ সময়কাল.</string>
+  <string name="pref_imageduration_dlg">সময়ৰ দৈৰ্ঘ্য (মিলিছেকেণ্ডত) প্ৰতিখন ছবি প্ৰদৰ্শন কৰিবলৈ:</string>
+  <string name="pref_wakeupafterduration_title">নিৰ্দিষ্ট সময়ৰ পিছত সাৰ পোৱা.</string>
+  <string name="pref_wakeupafterduration_dlg">সৰ্বাধিক সময়সীমা (মিনিটৰ ভিতৰত) স্লাইডশ্ব\' প্ৰদৰ্শন কৰিবলৈ:</string>
+  <string name="pref_usemediastore_title">ব্যৱহাৰ MediaStore যোগানকাৰী.</string>
+  <string name="pref_usemediastore_dlg">ৰ পৰা ছবি দেখুৱাওক Android সংলগ্ন ষ্টোৰেজ ডিভাইচসমূহৰ সূচী:</string>
+  <string name="pref_directoryselector_title">ডাইৰেক্টৰীৰ পথ.</string>
+  <string name="pref_directoryselector_dlg">সূচী:</string>
+  <string name="pref_recursedirectory_title">উপ-ডাইৰেক্টৰীবোৰত পুনৰ প্ৰৱেশ কৰক.</string>
+  <string name="pref_recursedirectory_dlg">সকলো উপ-ডাইৰেক্টৰীৰ পৰা ছবি অন্তৰ্ভুক্ত কৰক:</string>
+  <string name="pref_shuffle_title">যাদৃচ্ছিক ক্ৰম.</string>
+  <string name="pref_shuffle_dlg">ছবিবোৰৰ ক্ৰম যাদৃচ্ছিকভাৱে শ্বাফল কৰক:</string>
+  <string name="toast_storage_permission_denied">সংৰক্ষণৰ অনুমতি প্ৰয়োজন।</string>
+</resources>

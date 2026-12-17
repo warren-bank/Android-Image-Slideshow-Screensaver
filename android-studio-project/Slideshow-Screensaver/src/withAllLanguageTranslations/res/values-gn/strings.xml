@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Ta\'anga\'i Jehechauka Ñembohasaha</string>
+  <string name="image_content_description">Ta\'anga</string>
+  <string name="pref_value_enabled">Oñemohenda</string>
+  <string name="pref_value_disabled">Ikatupyry\'ỹva</string>
+  <string name="pref_settings_title">Ta\'anga ñembohasa ñemboheko</string>
+  <string name="pref_imageduration_title">Ta\'anga pukukue.</string>
+  <string name="pref_imageduration_dlg">Ára pukukue (milisegúndope) Ohechauka hag̃ua peteĩteĩ ta\'anga:</string>
+  <string name="pref_wakeupafterduration_title">Páy jey ára rire.</string>
+  <string name="pref_wakeupafterduration_dlg">Ára pukukue tuichavéva (aravo\'ípe) Ohechauka hag̃ua ta\'anga ñembohasa:</string>
+  <string name="pref_usemediastore_title">Eipuru MediaStore Me\'ẽha.</string>
+  <string name="pref_usemediastore_dlg">Ehechauka ta\'angakuéra...gui Android Moñe\'ẽrã mbojoajuhápe oñemoĩva:</string>
+  <string name="pref_directoryselector_title">Tape marandurenda pegua.</string>
+  <string name="pref_directoryselector_dlg">Tysýi:</string>
+  <string name="pref_recursedirectory_title">Eike vore\'atykuérape.</string>
+  <string name="pref_recursedirectory_dlg">Emoinge ta\'anga opaite karpéta\'i guive:</string>
+  <string name="pref_shuffle_title">Jejerure oñembojehe\'áva.</string>
+  <string name="pref_shuffle_dlg">Embojere rei ta\'angakuéra rendaguépe.:</string>
+  <string name="toast_storage_permission_denied">Oñeikotevẽ jeporurã ñongatuharã</string>
+</resources>

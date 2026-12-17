@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Ekran-sove diaporama</string>
+  <string name="image_content_description">Foto</string>
+  <string name="pref_value_enabled">Aktive</string>
+  <string name="pref_value_disabled">Andikape</string>
+  <string name="pref_settings_title">Paramèt diaporama</string>
+  <string name="pref_imageduration_title">Dire imaj.</string>
+  <string name="pref_imageduration_dlg">Dire tan (nan milisegonn) pou afiche chak imaj:</string>
+  <string name="pref_wakeupafterduration_title">Reveye apre dire.</string>
+  <string name="pref_wakeupafterduration_dlg">Dire maksimòm (nan kèk minit) Pou afiche diaporama a:</string>
+  <string name="pref_usemediastore_title">Itilize MediaStore founisè.</string>
+  <string name="pref_usemediastore_dlg">Montre imaj ki soti nan Android Endèks aparèy depo ki konekte yo:</string>
+  <string name="pref_directoryselector_title">Chemen katab.</string>
+  <string name="pref_directoryselector_dlg">Repertwa:</string>
+  <string name="pref_recursedirectory_title">Antre nan sou-dosye yo.</string>
+  <string name="pref_recursedirectory_dlg">Enkli imaj ki soti nan tout sou-dosye yo:</string>
+  <string name="pref_shuffle_title">Lòd o aza.</string>
+  <string name="pref_shuffle_dlg">Melanje lòd imaj yo o aza:</string>
+  <string name="toast_storage_permission_denied">Pèmisyon depo obligatwa</string>
+</resources>

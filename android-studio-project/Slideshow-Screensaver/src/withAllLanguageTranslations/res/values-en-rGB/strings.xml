@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Slideshow Screensaver</string>
+  <string name="image_content_description">Photo</string>
+  <string name="pref_value_enabled">Enabled</string>
+  <string name="pref_value_disabled">Disabled</string>
+  <string name="pref_settings_title">Slideshow Settings</string>
+  <string name="pref_imageduration_title">Image duration.</string>
+  <string name="pref_imageduration_dlg">Time duration (in milliseconds) to display each image:</string>
+  <string name="pref_wakeupafterduration_title">Wake up after duration.</string>
+  <string name="pref_wakeupafterduration_dlg">Maximum time duration (in minutes) to display slideshow:</string>
+  <string name="pref_usemediastore_title">Use MediaStore provider.</string>
+  <string name="pref_usemediastore_dlg">Show images from the Android index of attached storage devices:</string>
+  <string name="pref_directoryselector_title">Directory path.</string>
+  <string name="pref_directoryselector_dlg">Directory:</string>
+  <string name="pref_recursedirectory_title">Recurse into subdirectories.</string>
+  <string name="pref_recursedirectory_dlg">Include images from all subdirectories:</string>
+  <string name="pref_shuffle_title">Random order.</string>
+  <string name="pref_shuffle_dlg">Randomly shuffle the order of images:</string>
+  <string name="toast_storage_permission_denied">Storage permission is required</string>
+</resources>

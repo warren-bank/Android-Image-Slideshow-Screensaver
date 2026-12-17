@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Sklêrijer diaporama</string>
+  <string name="image_content_description">Luc\'hskeudenn</string>
+  <string name="pref_value_enabled">Gweredekaet</string>
+  <string name="pref_value_disabled">Ampech</string>
+  <string name="pref_settings_title">Arventennoù ar skeudennaoueg</string>
+  <string name="pref_imageduration_title">Padelezh ar skeudenn.</string>
+  <string name="pref_imageduration_dlg">Padelezh an amzer (e milisekondennoù) Diskouez pep skeudenn:</string>
+  <string name="pref_wakeupafterduration_title">Dihuniñ goude an amzeriad.</string>
+  <string name="pref_wakeupafterduration_dlg">Padelezh amzer vrasañ (e-barzh munutennoù) Diskouez an diaporama:</string>
+  <string name="pref_usemediastore_title">Implijout MediaStore Pourvezer.</string>
+  <string name="pref_usemediastore_dlg">Diskouez skeudennoù eus an Android Meneger an ardivinkoù stokañ staget:</string>
+  <string name="pref_directoryselector_title">Hentad ar rollad.</string>
+  <string name="pref_directoryselector_dlg">Roll:</string>
+  <string name="pref_recursedirectory_title">Mont en-dro en is-direktorioù.</string>
+  <string name="pref_recursedirectory_dlg">Enklozañ skeudennoù an holl is-direktorioù:</string>
+  <string name="pref_shuffle_title">Urzh dre zegouezh.</string>
+  <string name="pref_shuffle_dlg">Meskañ an urzh skeudennoù en un doare dargouezhek:</string>
+  <string name="toast_storage_permission_denied">Ret eo kaout an aotre stokañ.</string>
+</resources>

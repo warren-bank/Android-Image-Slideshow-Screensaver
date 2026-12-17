@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Mpampitahiry efijery fampisehoana sary</string>
+  <string name="image_content_description">Sary</string>
+  <string name="pref_value_enabled">Azo ampiasaina</string>
+  <string name="pref_value_disabled">Sendra</string>
+  <string name="pref_settings_title">Fikirana fampisehoana sary</string>
+  <string name="pref_imageduration_title">Faharetan\'ny sary.</string>
+  <string name="pref_imageduration_dlg">Faharetan\'ny fotoana (amin\'ny milisegondra) haneho ny sary tsirairay:</string>
+  <string name="pref_wakeupafterduration_title">Mifoha aorian\'ny faharetany.</string>
+  <string name="pref_wakeupafterduration_dlg">Faharetan\'ny fotoana ambony indrindra (ao anatin\'ny minitra vitsy) Haneho ny diaporama:</string>
+  <string name="pref_usemediastore_title">Ampiasao MediaStore mpamatsy.</string>
+  <string name="pref_usemediastore_dlg">Asehoy ny sary avy amin\'ny Android Lisitry ny fitaovana fitahirizana mifandray:</string>
+  <string name="pref_directoryselector_title">Lalana mankany amin\'ny lahatahiry.</string>
+  <string name="pref_directoryselector_dlg">Lisitra:</string>
+  <string name="pref_recursedirectory_title">Miverina ao anatin\'ireo lahatahiry zanany.</string>
+  <string name="pref_recursedirectory_dlg">Ampidiro ny sary avy amin\'ny lahatahiry zanaka rehetra:</string>
+  <string name="pref_shuffle_title">Filaharana kisendrasendra.</string>
+  <string name="pref_shuffle_dlg">Afangaro kisendrasendra ny filaharan\'ny sary:</string>
+  <string name="toast_storage_permission_denied">Takiana ny fahazoan-dàlana hitahiry</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Слайд шоу дэлгэцийн хамгаалагч</string>
+  <string name="image_content_description">Зураг</string>
+  <string name="pref_value_enabled">Чуулган</string>
+  <string name="pref_value_disabled">Хөгжлийн бэрхшээлтэй</string>
+  <string name="pref_settings_title">Слайд шоу тохиргоо</string>
+  <string name="pref_imageduration_title">Зургийн үргэлжлэх хугацаа.</string>
+  <string name="pref_imageduration_dlg">Цаг хугацааны үргэлжлэх хугацаа (ммс-ээр) зураг бүрийг харуулах:</string>
+  <string name="pref_wakeupafterduration_title">Хугацаа дууссаны дараа сэрэх.</string>
+  <string name="pref_wakeupafterduration_dlg">Хамгийн их хугацаа (хэдхэн минутын дотор) Слайд шоу харуулах:</string>
+  <string name="pref_usemediastore_title">Ашиглах MediaStore хангагч.</string>
+  <string name="pref_usemediastore_dlg">-аас зургуудыг харуулах Android Хавсаргасан хадгалах төхөөрөмжүүдийн индекс:</string>
+  <string name="pref_directoryselector_title">Хавтасны зам.</string>
+  <string name="pref_directoryselector_dlg">Мэнежмент:</string>
+  <string name="pref_recursedirectory_title">Дэд хавтас руу дахин орох.</string>
+  <string name="pref_recursedirectory_dlg">Бүх дэд хавтасуудаас зургуудыг оруулах:</string>
+  <string name="pref_shuffle_title">Санамсаргүй дараалал.</string>
+  <string name="pref_shuffle_dlg">Зурагнуудын дарааллыг санамсаргүйгээр холино:</string>
+  <string name="toast_storage_permission_denied">Хадгалах зөвшөөрөл шаардлагатай</string>
+</resources>

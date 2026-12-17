@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Показ слайдів зберігача екрана</string>
+  <string name="app_name">Заставка у вигляді слайд-шоу</string>
   <string name="image_content_description">Фото</string>
   <string name="pref_value_enabled">Увімкнено</string>
-  <string name="pref_value_disabled">Вимкнений</string>
-  <string name="pref_settings_title">Параметри показу слайдів</string>
-  <string name="pref_imageduration_title">Тривалість часу (ms).</string>
-  <string name="pref_imageduration_dlg">Введіть тривалість часу (ms) Для показу зображень:</string>
-  <string name="pref_usemediastore_title">Використовувати MediaStore провайдер.</string>
-  <string name="pref_usemediastore_dlg">Показати зображення з Android індекс приєднаних пристроїв зберігання даних:</string>
+  <string name="pref_value_disabled">З інвалідністю</string>
+  <string name="pref_settings_title">Налаштування слайд-шоу</string>
+  <string name="pref_imageduration_title">Тривалість зображення.</string>
+  <string name="pref_imageduration_dlg">Тривалість (у мілісекундах) щоб відобразити кожне зображення:</string>
+  <string name="pref_wakeupafterduration_title">Прокинутися через певний час.</string>
+  <string name="pref_wakeupafterduration_dlg">Максимальна тривалість (за кілька хвилин) щоб переглянути слайд-шоу:</string>
+  <string name="pref_usemediastore_title">Використання MediaStore постачальник.</string>
+  <string name="pref_usemediastore_dlg">Показати зображення з Android перелік підключених пристроїв зберігання даних:</string>
   <string name="pref_directoryselector_title">Шлях до каталогу.</string>
   <string name="pref_directoryselector_dlg">Каталог:</string>
-  <string name="pref_recursedirectory_title">Рекурсивно в підкаталоги.</string>
-  <string name="pref_recursedirectory_dlg">Включати зображення з усіх підкаталогів:</string>
+  <string name="pref_recursedirectory_title">Виконувати рекурсивний пошук у підкаталогах.</string>
+  <string name="pref_recursedirectory_dlg">Включити зображення з усіх підкаталогів:</string>
   <string name="pref_shuffle_title">Випадковий порядок.</string>
-  <string name="pref_shuffle_dlg">Випадково перемішати порядок зображень:</string>
-  <string name="toast_storage_permission_denied">Потрібен дозвіл на зберігання</string>
+  <string name="pref_shuffle_dlg">Перемішати порядок зображень у випадковому порядку:</string>
+  <string name="toast_storage_permission_denied">Потрібен дозвіл на збереження даних</string>
 </resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Rikch\'akuna Kuyuriy Amachaq</string>
+  <string name="image_content_description">Rikcha</string>
+  <string name="pref_value_enabled">Atichisqa</string>
+  <string name="pref_value_disabled">Uqllayuq</string>
+  <string name="pref_settings_title">Rikch\'a Purichiy Allichaykuna</string>
+  <string name="pref_imageduration_title">Rikch\'ap unaynin.</string>
+  <string name="pref_imageduration_dlg">Pacha unaynin (milisegundokunapi) Sapa rikch\'ata rikuchinapaq:</string>
+  <string name="pref_wakeupafterduration_title">Unay qhipata rikch\'ariy.</string>
+  <string name="pref_wakeupafterduration_dlg">Aswan unay pacha (Pisi minutukunapi) Rikuchiy llipipiy rikch\'akunata:</string>
+  <string name="pref_usemediastore_title">Hap\'iy MediaStore Qunakuq.</string>
+  <string name="pref_usemediastore_dlg">Rikuchiy siq\'ikunata...manta Android Churasqa waqaychana llamk\'anakunap yupaynin:</string>
+  <string name="pref_directoryselector_title">Directorio ñan.</string>
+  <string name="pref_directoryselector_dlg">T\'aqwiruna:</string>
+  <string name="pref_recursedirectory_title">Ukhupi kaq karu qillqana wasikunaman kutiriy.</string>
+  <string name="pref_recursedirectory_dlg">Tukuy ukhu karpitakunamanta siq\'ikunata yapay:</string>
+  <string name="pref_shuffle_title">Mana ñiqichasqa kamachiy.</string>
+  <string name="pref_shuffle_dlg">Ritraturkunap qatiqayninta mayqinmanpas ch\'aqruy.:</string>
+  <string name="toast_storage_permission_denied">Waqaychanapaq saqillayqa munakunmi.</string>
+</resources>

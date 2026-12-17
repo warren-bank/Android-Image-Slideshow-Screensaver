@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Слайдшоу экран коргоочу</string>
+  <string name="image_content_description">Сүрөт</string>
+  <string name="pref_value_enabled">Күйгүзүлгөн</string>
+  <string name="pref_value_disabled">Мүмкүнчүлүгү чектелген</string>
+  <string name="pref_settings_title">Слайд-шоу жөндөөлөрү</string>
+  <string name="pref_imageduration_title">Сүрөттүн узактыгы.</string>
+  <string name="pref_imageduration_dlg">Убакыттын узактыгы (миллисекундда) ар бир сүрөттү көрсөтүү:</string>
+  <string name="pref_wakeupafterduration_title">Убакыт аяктагандан кийин ойгонуңуз.</string>
+  <string name="pref_wakeupafterduration_dlg">Максималдуу убакыт узактыгы (минуттарда) Слайд-шоу көрсөтүү:</string>
+  <string name="pref_usemediastore_title">Колдонуңуз MediaStore Кызмат көрсөтүүчү.</string>
+  <string name="pref_usemediastore_dlg">Сүрөттөрдү көрсөтүү Android Туташтырылган сактоо түзмөктөрүнүн тизмеси:</string>
+  <string name="pref_directoryselector_title">Папканын жолу.</string>
+  <string name="pref_directoryselector_dlg">Каталог:</string>
+  <string name="pref_recursedirectory_title">Кічинекей папкаларга кирүү.</string>
+  <string name="pref_recursedirectory_dlg">Бардык подпапкалардан сүрөттөрдү киргизүү:</string>
+  <string name="pref_shuffle_title">Кезексиз тартип.</string>
+  <string name="pref_shuffle_dlg">Сүрөттөрдүн тартибин кокустан аралаштырыңыз:</string>
+  <string name="toast_storage_permission_denied">Сактоо уруксаты талап кылынат</string>
+</resources>

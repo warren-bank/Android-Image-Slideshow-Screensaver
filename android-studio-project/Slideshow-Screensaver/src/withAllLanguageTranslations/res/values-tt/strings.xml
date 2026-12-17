@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Слайд-шоу экран саклагычы</string>
+  <string name="image_content_description">Фото</string>
+  <string name="pref_value_enabled">Эшләтеп җибәрелгән</string>
+  <string name="pref_value_disabled">Инвалид</string>
+  <string name="pref_settings_title">Слайд-шоу көйләүләре</string>
+  <string name="pref_imageduration_title">Сүрәтнең дәвамлылыгы.</string>
+  <string name="pref_imageduration_dlg">Вакыт дәвамлылыгы (миллисекундларда) Һәр рәсемне күрсәтү өчен:</string>
+  <string name="pref_wakeupafterduration_title">Вакыт узгач уянырга.</string>
+  <string name="pref_wakeupafterduration_dlg">Максималь вакыт дәвамлылыгы (минут эчендә) Слайд-шоу күрсәтү:</string>
+  <string name="pref_usemediastore_title">Куллан MediaStore хезмәт күрсәтүче.</string>
+  <string name="pref_usemediastore_dlg">Шуныңдан рәсемнәрне күрсәтегез Android Тоташтырылган саклагыч җайланмаларының индексы:</string>
+  <string name="pref_directoryselector_title">Директория юлы.</string>
+  <string name="pref_directoryselector_dlg">Исемлек:</string>
+  <string name="pref_recursedirectory_title">Подпапкаларга керергә.</string>
+  <string name="pref_recursedirectory_dlg">Барлык подпапкалардан рәсемнәрне кертү:</string>
+  <string name="pref_shuffle_title">Төрле тәртип.</string>
+  <string name="pref_shuffle_dlg">Сүрәтләрнең тәртибен очраклы рәвештә бутатыгыз:</string>
+  <string name="toast_storage_permission_denied">Саклау рөхсәте кирәк</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Dia-skyfskermbesparer</string>
+  <string name="image_content_description">Foto</string>
+  <string name="pref_value_enabled">Geskakel</string>
+  <string name="pref_value_disabled">Gestremd</string>
+  <string name="pref_settings_title">Diaprojekinstellings</string>
+  <string name="pref_imageduration_title">Beeldduur.</string>
+  <string name="pref_imageduration_dlg">Tydduur (in millisekondes) om elke beeld te vertoon:</string>
+  <string name="pref_wakeupafterduration_title">Ontwaak na duur.</string>
+  <string name="pref_wakeupafterduration_dlg">Maximum tydsduur (in minute) om skyfievertoning te vertoon:</string>
+  <string name="pref_usemediastore_title">Gebruik MediaStore verskaffer.</string>
+  <string name="pref_usemediastore_dlg">Wys beelde van die Android indeks van aangehegte bergingsapparaat:</string>
+  <string name="pref_directoryselector_title">Gidspad.</string>
+  <string name="pref_directoryselector_dlg">Gids:</string>
+  <string name="pref_recursedirectory_title">Herhaal in subdirektories.</string>
+  <string name="pref_recursedirectory_dlg">Sluit beelde uit alle subgidse in:</string>
+  <string name="pref_shuffle_title">Random volgorde.</string>
+  <string name="pref_shuffle_dlg">Randomiseer die volgorde van beelde:</string>
+  <string name="toast_storage_permission_denied">Bergingstoestemming is vereis</string>
+</resources>

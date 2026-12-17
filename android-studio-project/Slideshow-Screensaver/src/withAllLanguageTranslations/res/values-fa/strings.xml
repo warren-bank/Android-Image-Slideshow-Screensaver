@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">اسلایدشو محافظ صفحه</string>
+  <string name="image_content_description">عکس</string>
+  <string name="pref_value_enabled">فعال</string>
+  <string name="pref_value_disabled">معلول</string>
+  <string name="pref_settings_title">تنظیمات اسلایدشو</string>
+  <string name="pref_imageduration_title">مدت زمان تصویر.</string>
+  <string name="pref_imageduration_dlg">مدت زمان (به میلی‌ثانیه) نمایش هر تصویر:</string>
+  <string name="pref_wakeupafterduration_title">بیدار شدن پس از مدت زمان.</string>
+  <string name="pref_wakeupafterduration_dlg">حداکثر مدت زمان (در عرض چند دقیقه) نمایش اسلایدشو:</string>
+  <string name="pref_usemediastore_title">استفاده کنید MediaStore ارائه‌دهنده.</string>
+  <string name="pref_usemediastore_dlg">تصاویر را از ... نمایش دهید Android فهرست دستگاه‌های ذخیره‌سازی متصل:</string>
+  <string name="pref_directoryselector_title">مسیر دایرکتوری.</string>
+  <string name="pref_directoryselector_dlg">فهرست:</string>
+  <string name="pref_recursedirectory_title">بازگشت به زیرپوشه‌ها.</string>
+  <string name="pref_recursedirectory_dlg">تصاویر را از تمام زیرپوشه‌ها شامل کنید:</string>
+  <string name="pref_shuffle_title">ترتیب تصادفی.</string>
+  <string name="pref_shuffle_dlg">ترتیب تصاویر را به‌صورت تصادفی مرتب کنید:</string>
+  <string name="toast_storage_permission_denied">مجوز ذخیره‌سازی لازم است</string>
+</resources>

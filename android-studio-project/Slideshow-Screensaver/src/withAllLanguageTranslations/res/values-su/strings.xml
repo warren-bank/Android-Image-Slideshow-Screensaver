@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Slideshow Screensaver</string>
+  <string name="image_content_description">Foto</string>
+  <string name="pref_value_enabled">Diaktipkeun</string>
+  <string name="pref_value_disabled">Cacad</string>
+  <string name="pref_settings_title">Setélan Slideshow</string>
+  <string name="pref_imageduration_title">Lila gambar.</string>
+  <string name="pref_imageduration_dlg">Lila waktos (dina milidetik) pikeun nembongkeun unggal gambar:</string>
+  <string name="pref_wakeupafterduration_title">Hudang sanggeus lilana.</string>
+  <string name="pref_wakeupafterduration_dlg">Waktos maksimal (dina sababaraha menit) pikeun nembongkeun slideshow:</string>
+  <string name="pref_usemediastore_title">Paké MediaStore panyadia.</string>
+  <string name="pref_usemediastore_dlg">Témbongkeun gambar ti Android daptar alat panyimpen anu napel:</string>
+  <string name="pref_directoryselector_title">Jalan diréktori.</string>
+  <string name="pref_directoryselector_dlg">Diréktori:</string>
+  <string name="pref_recursedirectory_title">Maleukan kana subdirektori.</string>
+  <string name="pref_recursedirectory_dlg">Kalebetkeun gambar tina sakabéh subdirektori:</string>
+  <string name="pref_shuffle_title">Urutan acak.</string>
+  <string name="pref_shuffle_dlg">acakkeun urutan gambar sacara acak:</string>
+  <string name="toast_storage_permission_denied">Idin panyimpenan diperlukeun</string>
+</resources>

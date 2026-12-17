@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Šetrič Screensaver</string>
+  <string name="app_name">Šetrič obrazovky s prezentáciou</string>
   <string name="image_content_description">Fotografia</string>
-  <string name="pref_value_enabled">Povolené</string>
-  <string name="pref_value_disabled">Zakázané</string>
-  <string name="pref_settings_title">Nastavenia prehliadky slideshow</string>
-  <string name="pref_imageduration_title">Trvanie času (ms).</string>
-  <string name="pref_imageduration_dlg">Zadať čas trvania (ms) na zobrazenie obrázkov:</string>
+  <string name="pref_value_enabled">Zapnuté</string>
+  <string name="pref_value_disabled">Znevýhodnení</string>
+  <string name="pref_settings_title">Nastavenia prezentácie</string>
+  <string name="pref_imageduration_title">Trvanie obrázku.</string>
+  <string name="pref_imageduration_dlg">Trvanie (v milisekundách) na zobrazenie každého obrázku:</string>
+  <string name="pref_wakeupafterduration_title">Prebudiť sa po uplynutí času.</string>
+  <string name="pref_wakeupafterduration_dlg">Maximálna dĺžka trvania (v minútach) na zobrazenie prezentácie:</string>
   <string name="pref_usemediastore_title">Použitie MediaStore poskytovateľ.</string>
-  <string name="pref_usemediastore_dlg">Zobraziť obrázky z Android index pripojených úložných zariadení:</string>
+  <string name="pref_usemediastore_dlg">Zobraziť obrázky z Android zoznam pripojených úložných zariadení:</string>
   <string name="pref_directoryselector_title">Cesta k adresáru.</string>
   <string name="pref_directoryselector_dlg">Adresár:</string>
-  <string name="pref_recursedirectory_title">Rekurovať do podadresárov.</string>
+  <string name="pref_recursedirectory_title">Prehľadávať podadresáre rekurzívne.</string>
   <string name="pref_recursedirectory_dlg">Zahrnúť obrázky zo všetkých podadresárov:</string>
-  <string name="pref_shuffle_title">Náhodný príkaz.</string>
+  <string name="pref_shuffle_title">Náhodné poradie.</string>
   <string name="pref_shuffle_dlg">Náhodne zamiešať poradie obrázkov:</string>
-  <string name="toast_storage_permission_denied">Vyžaduje sa oprávnenie na úložný priestor</string>
+  <string name="toast_storage_permission_denied">Je potrebné povolenie na ukladanie</string>
 </resources>

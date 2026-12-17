@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Սլայդշոու էկրանապահ</string>
+  <string name="image_content_description">Լուսանկար</string>
+  <string name="pref_value_enabled">Ակտիվացված</string>
+  <string name="pref_value_disabled">Հաշմանդամ</string>
+  <string name="pref_settings_title">Սլայդշոուի կարգավորումներ</string>
+  <string name="pref_imageduration_title">Նկարի տևողություն.</string>
+  <string name="pref_imageduration_dlg">Ժամանակի տևողություն (միլի վայրկյաններով) յուրաքանչյուր պատկեր ցուցադրելու համար:</string>
+  <string name="pref_wakeupafterduration_title">Ժամկետի ավարտից հետո արթնանալ.</string>
+  <string name="pref_wakeupafterduration_dlg">Առավելագույն ժամանակի տևողություն (րոպեների ընթացքում) Ցուցադրել սլայդշոու:</string>
+  <string name="pref_usemediastore_title">Օգտագործել MediaStore մատակարար.</string>
+  <string name="pref_usemediastore_dlg">Ցուցադրել պատկերները Android կցված պահեստավորման սարքերի ցուցիչ:</string>
+  <string name="pref_directoryselector_title">Թղթապանակի ուղին.</string>
+  <string name="pref_directoryselector_dlg">Ցուցիչ:</string>
+  <string name="pref_recursedirectory_title">Մուտք գործել ենթաֆայլային թղթապանակներ.</string>
+  <string name="pref_recursedirectory_dlg">Բոլոր ենթահատորներից ներառել պատկերներ:</string>
+  <string name="pref_shuffle_title">Հերթականություն պատահական.</string>
+  <string name="pref_shuffle_dlg">Պատահական կարգով խառնել պատկերների հերթականությունը։:</string>
+  <string name="toast_storage_permission_denied">Պահպանման թույլտվություն պահանջվում է</string>
+</resources>

@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Taispeántas Sleamhnán Scáileáin</string>
+  <string name="app_name">Sábhálaithe Scáileáin Taispeántas Sleamhnán</string>
   <string name="image_content_description">Grianghraf</string>
-  <string name="pref_value_enabled">Cumasaithe</string>
-  <string name="pref_value_disabled">Fotha</string>
-  <string name="pref_settings_title">Socruithe Sleamhnán</string>
-  <string name="pref_imageduration_title">Fad Ama (ms).</string>
-  <string name="pref_imageduration_dlg">Iontráil lá ama (ms) chun íomhánna a thaispeáint:</string>
-  <string name="pref_usemediastore_title">Úsáid: MediaStore soláthraí.</string>
-  <string name="pref_usemediastore_dlg">Taispeáin íomhánna ó na Android innéacs de ghléasanna stórála ceangailte:</string>
-  <string name="pref_directoryselector_title">Conair chomhadlann.</string>
-  <string name="pref_directoryselector_dlg">Comhadlann:</string>
-  <string name="pref_recursedirectory_title">Athchúrsáil isteach i gcomhadlanna.</string>
-  <string name="pref_recursedirectory_dlg">Cuir íomhánna ó gach fochomhadlann:</string>
-  <string name="pref_shuffle_title">Ordú randamach.</string>
-  <string name="pref_shuffle_dlg">Randón a mhúchadh an t-ordú íomhánna:</string>
+  <string name="pref_value_enabled">Cumasaichte</string>
+  <string name="pref_value_disabled">Míchumasach</string>
+  <string name="pref_settings_title">Socruithe an tSeó Sleamhnán</string>
+  <string name="pref_imageduration_title">Fad na híomhá.</string>
+  <string name="pref_imageduration_dlg">Fad ama (i milleasoicindí) gach íomhá a thaispeáint:</string>
+  <string name="pref_wakeupafterduration_title">Dúisigh tar éis na tréimhse.</string>
+  <string name="pref_wakeupafterduration_dlg">Fad uasta ama (i gceann nóiméad) Taispeáin an taispeántas sleamhnán:</string>
+  <string name="pref_usemediastore_title">Úsáid MediaStore soláthraí.</string>
+  <string name="pref_usemediastore_dlg">Taispeáin íomhánna ón Android Innéacs na ngléasanna stórála ceangailte:</string>
+  <string name="pref_directoryselector_title">Conair an eolaire.</string>
+  <string name="pref_directoryselector_dlg">Eolaire:</string>
+  <string name="pref_recursedirectory_title">Aistriú go fothreoracha.</string>
+  <string name="pref_recursedirectory_dlg">Cuir san áireamh íomhánna ó na fothreoracha uile:</string>
+  <string name="pref_shuffle_title">Ord randamach.</string>
+  <string name="pref_shuffle_dlg">Measc an t-ord na n-íomhánna go randamach.:</string>
   <string name="toast_storage_permission_denied">Tá cead stórála ag teastáil</string>
 </resources>

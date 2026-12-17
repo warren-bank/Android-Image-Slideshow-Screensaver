@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Xihlayisi-xikirini xa Slideshow</string>
+  <string name="image_content_description">Xifaniso</string>
+  <string name="pref_value_enabled">Ku pfuriwile</string>
+  <string name="pref_value_disabled">Lava lamaleke</string>
+  <string name="pref_settings_title">Swilunghiselelo swa Slideshow</string>
+  <string name="pref_imageduration_title">Nkarhi wa xifaniso.</string>
+  <string name="pref_imageduration_dlg">Nkarhi lowu tekaka (hi timilisekoni) ku kombisa xifaniso xin\'wana na xin\'wana:</string>
+  <string name="pref_wakeupafterduration_title">Pfuka endzhaku ka nkarhi.</string>
+  <string name="pref_wakeupafterduration_dlg">Nkarhi lowu nga hundzeleti (hi timinete) Ku kombisa slideshow:</string>
+  <string name="pref_usemediastore_title">Tirhisa MediaStore Muhakeri.</string>
+  <string name="pref_usemediastore_dlg">Kombisa swifaniso swo huma eka Android Nxaxamelo wa switirhisiwa swo hlayisela leswi namarhetiweke:</string>
+  <string name="pref_directoryselector_title">Ndlela ya dayirektori.</string>
+  <string name="pref_directoryselector_dlg">Nxaxamelo:</string>
+  <string name="pref_recursedirectory_title">Nghena eka swiphemu-dayirektori.</string>
+  <string name="pref_recursedirectory_dlg">Katsa swifaniso swo huma eka tidayirektori hinkwato leti nga ehansi:</string>
+  <string name="pref_shuffle_title">Ndlela leyi nga hlawuriwangiki.</string>
+  <string name="pref_shuffle_dlg">Hlanganisa hi xiwelo ku landzelelana ka swifaniso.:</string>
+  <string name="toast_storage_permission_denied">Mpfumelelo wo hlayisa wa laveka</string>
+</resources>

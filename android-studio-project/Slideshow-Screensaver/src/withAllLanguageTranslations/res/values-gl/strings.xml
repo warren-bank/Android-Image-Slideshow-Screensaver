@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Salvagardas de diapositivas</string>
+  <string name="image_content_description">Foto</string>
+  <string name="pref_value_enabled">Activado</string>
+  <string name="pref_value_disabled">Persoa con discapacidade</string>
+  <string name="pref_settings_title">Configuración da presentación de diapositivas</string>
+  <string name="pref_imageduration_title">Duración da imaxe.</string>
+  <string name="pref_imageduration_dlg">Duración do tempo (en milisegundos) para amosar cada imaxe:</string>
+  <string name="pref_wakeupafterduration_title">Despertar despois da duración.</string>
+  <string name="pref_wakeupafterduration_dlg">Duración máxima do tempo (en minutos) para amosar a presentación de diapositivas:</string>
+  <string name="pref_usemediastore_title">Usar MediaStore Proporcionador.</string>
+  <string name="pref_usemediastore_dlg">Mostrar imaxes do Android índice de dispositivos de almacenamento adxuntos:</string>
+  <string name="pref_directoryselector_title">Camiño do directorio.</string>
+  <string name="pref_directoryselector_dlg">Directorio:</string>
+  <string name="pref_recursedirectory_title">Recursar en subdirectorios.</string>
+  <string name="pref_recursedirectory_dlg">Inclúe imaxes de todos os subdirectorios:</string>
+  <string name="pref_shuffle_title">Orde aleatoria.</string>
+  <string name="pref_shuffle_dlg">Baralla aleatoriamente a orde das imaxes:</string>
+  <string name="toast_storage_permission_denied">É necesario o permiso de almacenamento.</string>
+</resources>

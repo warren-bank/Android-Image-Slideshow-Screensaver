@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Kilinda-skrini cha slaidi</string>
+  <string name="image_content_description">Picha</string>
+  <string name="pref_value_enabled">Imewezeshwa</string>
+  <string name="pref_value_disabled">Mlemavu</string>
+  <string name="pref_settings_title">Mipangilio ya slaidi</string>
+  <string name="pref_imageduration_title">Muda wa picha.</string>
+  <string name="pref_imageduration_dlg">Muda (katika milisekunde) kuonyesha kila picha:</string>
+  <string name="pref_wakeupafterduration_title">Amka baada ya muda.</string>
+  <string name="pref_wakeupafterduration_dlg">Muda mrefu zaidi (katika dakika chache) kuonyesha slaidi:</string>
+  <string name="pref_usemediastore_title">Tumia MediaStore mtoa huduma.</string>
+  <string name="pref_usemediastore_dlg">Onyesha picha kutoka kwa Android orodha ya vifaa vya kuhifadhia vilivyounganishwa:</string>
+  <string name="pref_directoryselector_title">Njia ya saraka.</string>
+  <string name="pref_directoryselector_dlg">Orodha:</string>
+  <string name="pref_recursedirectory_title">Rudia katika saraka ndogo.</string>
+  <string name="pref_recursedirectory_dlg">Jumuisha picha kutoka kwenye saraka ndogo zote:</string>
+  <string name="pref_shuffle_title">Orodha ya nasibu.</string>
+  <string name="pref_shuffle_dlg">Changanya kwa nasibu mpangilio wa picha:</string>
+  <string name="toast_storage_permission_denied">Idhini ya kuhifadhi inahitajika</string>
+</resources>

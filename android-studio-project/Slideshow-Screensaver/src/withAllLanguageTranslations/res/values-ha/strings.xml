@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Mai kiyaye allo na nunin hotuna</string>
+  <string name="image_content_description">Hoto</string>
+  <string name="pref_value_enabled">An kunna</string>
+  <string name="pref_value_disabled">Matai</string>
+  <string name="pref_settings_title">Saitunan nunin faifai</string>
+  <string name="pref_imageduration_title">Tsawon lokacin hoto.</string>
+  <string name="pref_imageduration_dlg">Tsawon lokaci (a cikin milisekondi) don nuna kowace hoto:</string>
+  <string name="pref_wakeupafterduration_title">Tashi bayan lokaci.</string>
+  <string name="pref_wakeupafterduration_dlg">Matsakaicin tsawon lokaci (a cikin mintuna) don nuna nunin hotuna:</string>
+  <string name="pref_usemediastore_title">Yi amfani da MediaStore Mai ba da.</string>
+  <string name="pref_usemediastore_dlg">Nuna hotuna daga Android jerin na\'urorin ajiya da aka haɗa:</string>
+  <string name="pref_directoryselector_title">Hanyar kundin adireshi.</string>
+  <string name="pref_directoryselector_dlg">Jerin:</string>
+  <string name="pref_recursedirectory_title">Komawa cikin ƙananan kundin adireshi.</string>
+  <string name="pref_recursedirectory_dlg">Haɗa hotuna daga dukkan ƙananan kundin adireshi:</string>
+  <string name="pref_shuffle_title">Jerin bazuwar.</string>
+  <string name="pref_shuffle_dlg">Rarraba tsarin hotuna ba tare da tsari ba:</string>
+  <string name="toast_storage_permission_denied">Ana buƙatar izinin ajiya</string>
+</resources>

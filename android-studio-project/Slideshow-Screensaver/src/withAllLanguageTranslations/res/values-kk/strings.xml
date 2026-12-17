@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Слайдшоу экран қорғағыш</string>
+  <string name="image_content_description">Сурет</string>
+  <string name="pref_value_enabled">Қосулы</string>
+  <string name="pref_value_disabled">Мүгедек</string>
+  <string name="pref_settings_title">Слайдшоу параметрлері</string>
+  <string name="pref_imageduration_title">Суреттің ұзақтығы.</string>
+  <string name="pref_imageduration_dlg">Уақыт ұзақтығы (миллисекундпен) Әрбір суретті көрсету:</string>
+  <string name="pref_wakeupafterduration_title">Уақыт өткеннен кейін ояту.</string>
+  <string name="pref_wakeupafterduration_dlg">Ең ұзақ уақыт аралығы (минут ішінде) Слайдшоуды көрсету:</string>
+  <string name="pref_usemediastore_title">Пайдалану MediaStore ұсынушы.</string>
+  <string name="pref_usemediastore_dlg">-ден суреттерді көрсету Android Қосылған сақтау құрылғыларының индексі:</string>
+  <string name="pref_directoryselector_title">Каталог жолы.</string>
+  <string name="pref_directoryselector_dlg">Тізілім:</string>
+  <string name="pref_recursedirectory_title">Қосалқы каталогтарға өту.</string>
+  <string name="pref_recursedirectory_dlg">Барлық кіші папкалардан суреттерді қосу:</string>
+  <string name="pref_shuffle_title">Кездейсоқ тәртіп.</string>
+  <string name="pref_shuffle_dlg">Суреттердің ретін кездейсоқ араластырыңыз:</string>
+  <string name="toast_storage_permission_denied">Сақтауға рұқсат қажет</string>
+</resources>

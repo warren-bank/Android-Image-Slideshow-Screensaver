@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">स्लाइड्-प्रदर्शन-स्क्रीनसेवर्</string>
+  <string name="image_content_description">चित्रम्</string>
+  <string name="pref_value_enabled">सक्षमः</string>
+  <string name="pref_value_disabled">विकलांगः</string>
+  <string name="pref_settings_title">स्लाइड्-प्रदर्शनस्य विन्यासाः</string>
+  <string name="pref_imageduration_title">चित्रकालः.</string>
+  <string name="pref_imageduration_dlg">कालपरिमाणम् (मिलिसेकण्डेषु) प्रत्येकं चित्रं प्रदर्शयितुम्:</string>
+  <string name="pref_wakeupafterduration_title">कालान्तरे जाग्र.</string>
+  <string name="pref_wakeupafterduration_dlg">अधिकतमकालपरिमाणम् (क्षणेषु) स्लाइड्-प्रदर्शनं प्रदर्शयितुम्:</string>
+  <string name="pref_usemediastore_title">उपयोगः MediaStore प्रदायकः.</string>
+  <string name="pref_usemediastore_dlg">तस्मात् छायाचित्राणि प्रदर्शय Android संलग्न-संग्रहयन्त्राणां सूची:</string>
+  <string name="pref_directoryselector_title">निर्देशिकापथः.</string>
+  <string name="pref_directoryselector_dlg">सूचीपत्रिका:</string>
+  <string name="pref_recursedirectory_title">उपनिर्देशिकासु पुनरागच्छतु.</string>
+  <string name="pref_recursedirectory_dlg">सर्वउपनिर्देशिकाभ्यः छायाचित्राणि समावेशयतु।:</string>
+  <string name="pref_shuffle_title">यदृच्छाक्रमः.</string>
+  <string name="pref_shuffle_dlg">चित्रक्रमाणां अनुक्रमं यादृच्छिकतया विक्षिप्नुहि।:</string>
+  <string name="toast_storage_permission_denied">भण्डारणानुमतिः अपेक्षिता अस्ति।</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Slayd-shou ekranni saqlagich</string>
+  <string name="image_content_description">Foto</string>
+  <string name="pref_value_enabled">Yoqilgan</string>
+  <string name="pref_value_disabled">Nogiron</string>
+  <string name="pref_settings_title">Slayd namoyishi sozlamalari</string>
+  <string name="pref_imageduration_title">Rasm davomiyligi.</string>
+  <string name="pref_imageduration_dlg">Vaqt davomiyligi (millisekundalarda) har bir rasmni ko\'rsatish:</string>
+  <string name="pref_wakeupafterduration_title">Vaqt o\'tgach uyg\'onish.</string>
+  <string name="pref_wakeupafterduration_dlg">Eng ko\'p vaqt davomiyligi (daqiqalarda) slayd namoyishini ko\'rsatish:</string>
+  <string name="pref_usemediastore_title">Ishlat MediaStore ta\'minlovchi.</string>
+  <string name="pref_usemediastore_dlg">Ushbu manbadan tasvirlarni ko\'rsating Android Ulanadigan saqlash qurilmalarining indeksi:</string>
+  <string name="pref_directoryselector_title">Papka yo\'li.</string>
+  <string name="pref_directoryselector_dlg">Katalog:</string>
+  <string name="pref_recursedirectory_title">Qoshimchalarni ostki papkalarga joylashtiring.</string>
+  <string name="pref_recursedirectory_dlg">Barcha ostki papkalardagi rasmlarni kiritish:</string>
+  <string name="pref_shuffle_title">Tasodifiy tartib.</string>
+  <string name="pref_shuffle_dlg">Rasmlar tartibini tasodifiy tarzda aralashtiring:</string>
+  <string name="toast_storage_permission_denied">Saqlash ruxsati talab etiladi</string>
+</resources>

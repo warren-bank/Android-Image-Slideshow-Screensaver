@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Skaidriu ekrano ekrano užsklanda</string>
+  <string name="app_name">Skaidrių peržiūros ekrano užsklanda</string>
   <string name="image_content_description">Nuotrauka</string>
-  <string name="pref_value_enabled">Įgalinti</string>
+  <string name="pref_value_enabled">Įjungta</string>
   <string name="pref_value_disabled">Neįgalieji</string>
-  <string name="pref_settings_title">Slapto nustatymų nustatymai</string>
-  <string name="pref_imageduration_title">Laiko trukmė (ms).</string>
-  <string name="pref_imageduration_dlg">Įveskite laiko trukmę (ms) rodyti paveikslėlius:</string>
-  <string name="pref_usemediastore_title">Naudoti MediaStore paslaugų teikėjas.</string>
-  <string name="pref_usemediastore_dlg">Rodyti vaizdus iš Android prijungtų saugojimo įtaisų rodyklės:</string>
-  <string name="pref_directoryselector_title">Aplanko kelias.</string>
-  <string name="pref_directoryselector_dlg">Aplankas:</string>
-  <string name="pref_recursedirectory_title">Rekurse į paaplankus.</string>
-  <string name="pref_recursedirectory_dlg">Įtraukti vaizdus iš visų paaplankų:</string>
+  <string name="pref_settings_title">Skaidrių peržiūros nustatymai</string>
+  <string name="pref_imageduration_title">Vaizdo trukmė.</string>
+  <string name="pref_imageduration_dlg">Trukmė (milisekundėmis) kad būtų rodomas kiekvienas paveikslėlis:</string>
+  <string name="pref_wakeupafterduration_title">Pabusti pasibaigus laikotarpiui.</string>
+  <string name="pref_wakeupafterduration_dlg">Maksimalus trukmės laikas (per kelias minutes) norint peržiūrėti skaidrių peržiūrą:</string>
+  <string name="pref_usemediastore_title">Naudojimas MediaStore teikėjas.</string>
+  <string name="pref_usemediastore_dlg">Rodyti nuotraukas iš Android Prijungtų saugojimo įrenginių sąrašas:</string>
+  <string name="pref_directoryselector_title">Katalogo kelias.</string>
+  <string name="pref_directoryselector_dlg">Katalogas:</string>
+  <string name="pref_recursedirectory_title">Išnagrinėti pakatalogius.</string>
+  <string name="pref_recursedirectory_dlg">Įtraukti paveikslėlius iš visų pakatalogių:</string>
   <string name="pref_shuffle_title">Atsitiktinė tvarka.</string>
-  <string name="pref_shuffle_dlg">Atsitiktinai suklaidinti atvaizdų užsakymą:</string>
-  <string name="toast_storage_permission_denied">Leidimo saugoti nereikia</string>
+  <string name="pref_shuffle_dlg">Atsitiktine tvarka sumaišykite paveikslėlių tvarką:</string>
+  <string name="toast_storage_permission_denied">Reikalingas leidimas naudoti saugyklą</string>
 </resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Diapositiba-aurkezpen pantaila-babeslea</string>
+  <string name="image_content_description">Argazkia</string>
+  <string name="pref_value_enabled">Gaitu</string>
+  <string name="pref_value_disabled">Ezintasuna</string>
+  <string name="pref_settings_title">Diapositiba-aurkezpenaren ezarpenak</string>
+  <string name="pref_imageduration_title">Irudiaren iraupena.</string>
+  <string name="pref_imageduration_dlg">Denbora iraupena (milisegundoetan) irudi bakoitza erakusteko:</string>
+  <string name="pref_wakeupafterduration_title">Denbora igaro ondoren esnatu.</string>
+  <string name="pref_wakeupafterduration_dlg">Denbora-tarte maximoa (minutu gutxitan) Diapositiba-aurreztapena erakutsi:</string>
+  <string name="pref_usemediastore_title">Erabili MediaStore hornitzaile.</string>
+  <string name="pref_usemediastore_dlg">Irudiak erakutsi Android Atxikitako biltegiratze-gailuen indizea:</string>
+  <string name="pref_directoryselector_title">Diretoriaren bidea.</string>
+  <string name="pref_directoryselector_dlg">Zerrenda:</string>
+  <string name="pref_recursedirectory_title">Azpidirektorioetara sartzea.</string>
+  <string name="pref_recursedirectory_dlg">Azpidirektorio guztietako irudiak barne hartu:</string>
+  <string name="pref_shuffle_title">Ausazko ordena.</string>
+  <string name="pref_shuffle_dlg">Irudien ordena ausaz nahastu:</string>
+  <string name="toast_storage_permission_denied">Gordetzeko baimena beharrezkoa da</string>
+</resources>
